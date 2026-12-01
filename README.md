@@ -264,13 +264,22 @@ To ensure high-quality, structured development and adhere to industry standard c
   </thead>
   <tbody>
     <tr>
-      <td><b><a href="https://github.com/PritamPalit-official/mandi-price-monitor">Fresh-Produce Price-Risk Monitor</a></b></td>
+      <td><b><a href="https://github.com/PritamPalit-official/Mandi-Price-Monitor">Fresh-Produce Price-Risk Monitor</a></b></td>
       <td>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
         <img src="https://img.shields.io/badge/DuckDB_SQL-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB" />
         <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
       </td>
-      <td>Engineered chunked streaming ETL validating 150k+ APMC records into 105k+ market-days; authored 8 SQL window views and 5-page Power BI procurement decision dashboard.</td>
+      <td>Chunked Python ETL validating 158k+ APMC records into 105k+ market-days; authored 8 SQL window views, 68-month backtest, and 5-page Power BI procurement dashboard.</td>
+    </tr>
+    <tr>
+      <td><b><a href="https://github.com/PritamPalit-official/ab-uplift-toolkit">A/B Test &amp; Uplift Analytics Toolkit</a></b></td>
+      <td>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/SciPy_Stats-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
+        <img src="https://img.shields.io/badge/Causal_ML-2ECC71?style=flat-square" alt="Causal ML" />
+      </td>
+      <td>Unit-tested (26 pytest tests) experimentation suite with SRM checks, CUPED (48.8% variance reduction), Holm/BH corrections, Two-Part spend model, and Qini uplift curves.</td>
     </tr>
     <tr>
       <td><b><a href="https://github.com/PritamPalit-official/TARGET_BUSINESS_CASE_STUDY">Target Brazil E-Commerce Analytics</a></b></td>
@@ -282,40 +291,22 @@ To ensure high-quality, structured development and adhere to industry standard c
       <td>Analyzed 100,000+ e-commerce orders across Brazil using SQL CTEs &amp; window functions. Optimized BigQuery queries, reducing runtime by 65% and improving SLA by 12%.</td>
     </tr>
     <tr>
+      <td><b><a href="https://github.com/PritamPalit-official/Delhivery-Feature-Engineering">Delhivery Logistics Feature Engineering</a></b></td>
+      <td>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Feature_Engineering-238636?style=flat-square" alt="Feature Engineering" />
+        <img src="https://img.shields.io/badge/Logistics-7F8C8D?style=flat-square" alt="Logistics" />
+      </td>
+      <td>Cleaned &amp; aggregated 144,867 raw logistics rows across 14,817 trips &amp; 26,368 OD legs; performed outlier treatment and hypothesis tests on actual vs. OSRM delivery times.</td>
+    </tr>
+    <tr>
       <td><b><a href="https://github.com/PritamPalit-official/Yulu-Bike_Sharing_BUSINESS_CASE_STUDY">Yulu E-Bike Demand Analysis</a></b></td>
       <td>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
         <img src="https://img.shields.io/badge/A%2FB_Testing-2ECC71?style=flat-square" alt="A/B Testing" />
         <img src="https://img.shields.io/badge/Hypothesis_Testing-9B59B6?style=flat-square" alt="Hypothesis Testing" />
       </td>
-      <td>Built hypothesis-testing sandbox (T-Test, ANOVA, Chi-Square, Tukey HSD) to explain ~35% of e-bike rental demand variance across weather and seasonality patterns.</td>
-    </tr>
-    <tr>
-      <td><b><a href="https://github.com/PritamPalit-official/LoanTap-Logistic-Regression">LoanTap Credit Underwriting</a></b></td>
-      <td>
-        <img src="https://img.shields.io/badge/Logistic_Regression-00F0FF?style=flat-square" alt="Logistic Regression" />
-        <img src="https://img.shields.io/badge/ROC_AUC-2980B9?style=flat-square" alt="ROC/AUC" />
-        <img src="https://img.shields.io/badge/Underwriting-E74C3C?style=flat-square" alt="Underwriting" />
-      </td>
-      <td>Developed logistic regression model to assess applicant creditworthiness and defaults, evaluating ROC-AUC thresholds to optimize risk vs. creditworthiness.</td>
-    </tr>
-    <tr>
-      <td><b><a href="https://github.com/PritamPalit-official/Movie-Recommender-System">Movie Recommender System</a></b></td>
-      <td>
-        <img src="https://img.shields.io/badge/Cosine_Similarity-FF5733?style=flat-square" alt="Cosine Similarity" />
-        <img src="https://img.shields.io/badge/NLP_Text-27AE60?style=flat-square" alt="NLP" />
-        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-      </td>
-      <td>Built content-based recommendation engine using TF-IDF and Cosine Similarity, deployed as an interactive Streamlit web application.</td>
-    </tr>
-    <tr>
-      <td><b><a href="https://github.com/PritamPalit-official/Delhivery-Feature-Engineering">Delhivery Feature Engineering</a></b></td>
-      <td>
-        <img src="https://img.shields.io/badge/Feature_Engineering-238636?style=flat-square" alt="Feature Engineering" />
-        <img src="https://img.shields.io/badge/Outliers-C0392B?style=flat-square" alt="Outliers" />
-        <img src="https://img.shields.io/badge/Logistics-7F8C8D?style=flat-square" alt="Logistics" />
-      </td>
-      <td>Clean raw trip data, aggregate legs, engineer route efficiency features, and winsorize logistics telemetry for forecast model readiness.</td>
+      <td>Built interactive hypothesis-testing sandbox (T-Test, ANOVA, Chi-Square, Tukey HSD) on 10,886 records explaining ~35% of e-bike rental demand variance.</td>
     </tr>
   </tbody>
 </table>
