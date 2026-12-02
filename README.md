@@ -282,6 +282,15 @@ To ensure high-quality, structured development and adhere to industry standard c
       <td>Unit-tested (26 pytest tests) experimentation suite with SRM checks, CUPED (48.8% variance reduction), Holm/BH corrections, Two-Part spend model, and Qini uplift curves.</td>
     </tr>
     <tr>
+      <td><b><a href="https://github.com/PritamPalit-official/mandi-data-quality">27-Rule SQL Data-Quality Audit Engine</a></b></td>
+      <td>
+        <img src="https://img.shields.io/badge/DuckDB_SQL-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest" />
+      </td>
+      <td>Metadata-driven 27-rule SQL engine verified against an independent Pandas oracle on 26 planted defect types (13 tests); cuts mean distortion by 9.1%–16.8% via <code>clean_prices</code>.</td>
+    </tr>
+    <tr>
       <td><b><a href="https://github.com/PritamPalit-official/TARGET_BUSINESS_CASE_STUDY">Target Brazil E-Commerce Analytics</a></b></td>
       <td>
         <img src="https://img.shields.io/badge/SQL-00758F?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
@@ -298,15 +307,6 @@ To ensure high-quality, structured development and adhere to industry standard c
         <img src="https://img.shields.io/badge/Logistics-7F8C8D?style=flat-square" alt="Logistics" />
       </td>
       <td>Cleaned &amp; aggregated 144,867 raw logistics rows across 14,817 trips &amp; 26,368 OD legs; performed outlier treatment and hypothesis tests on actual vs. OSRM delivery times.</td>
-    </tr>
-    <tr>
-      <td><b><a href="https://github.com/PritamPalit-official/Yulu-Bike_Sharing_BUSINESS_CASE_STUDY">Yulu E-Bike Demand Analysis</a></b></td>
-      <td>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/A%2FB_Testing-2ECC71?style=flat-square" alt="A/B Testing" />
-        <img src="https://img.shields.io/badge/Hypothesis_Testing-9B59B6?style=flat-square" alt="Hypothesis Testing" />
-      </td>
-      <td>Built interactive hypothesis-testing sandbox (T-Test, ANOVA, Chi-Square, Tukey HSD) on 10,886 records explaining ~35% of e-bike rental demand variance.</td>
     </tr>
   </tbody>
 </table>
