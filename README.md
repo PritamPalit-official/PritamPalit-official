@@ -271,7 +271,7 @@ To ensure high-quality, structured development and adhere to industry standard c
         <img src="https://img.shields.io/badge/DuckDB_SQL-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB" />
         <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
       </td>
-      <td>Chunked Python ETL validating 158k+ APMC records into 105k+ market-days; authored 8 SQL window views, 68-month backtest, and 5-page Power BI procurement dashboard.</td>
+      <td>Chunked Python ETL validating 158k+ APMC records into 105k+ market-days; authored 7 SQL window views, 68-month backtest, and 5-page Power BI procurement dashboard.</td>
     </tr>
     <tr>
       <td><b><a href="https://github.com/PritamPalit-official/ab-uplift-toolkit">A/B Test &amp; Uplift Analytics Toolkit</a></b></td>
@@ -298,7 +298,7 @@ To ensure high-quality, structured development and adhere to industry standard c
         <img src="https://img.shields.io/badge/Google_BigQuery-669DF2?style=flat-square&logo=google-cloud&logoColor=white" alt="BigQuery" />
         <img src="https://img.shields.io/badge/Operations-D35400?style=flat-square" alt="Operations" />
       </td>
-      <td>Analyzed 100,000+ e-commerce orders across Brazil using SQL CTEs &amp; window functions. Optimized BigQuery queries, reducing runtime by 65% and improving SLA by 12%.</td>
+      <td>Analyzed 10,000 e-commerce orders across 4 relational tables in SQLite/BigQuery SQL, uncovering regional delivery vs. estimate gaps, AM/PA freight outliers, and 70%+ credit-card installment patterns.</td>
     </tr>
     <tr>
       <td><b><a href="https://github.com/PritamPalit-official/Delhivery-Feature-Engineering">Delhivery Logistics Feature Engineering</a></b></td>
