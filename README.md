@@ -240,8 +240,7 @@ To ensure high-quality, structured development and adhere to industry standard c
 
 ## ⚡ Recent Activity
 <!--START_SECTION:activity-->
-- 🌿 Created branch `master` in [PritamPalit-official/mandi-data-quality](https://github.com/PritamPalit-official/mandi-data-quality)
-- 🌿 Created branch `master` in [PritamPalit-official/Mandi-Price-Monitor](https://github.com/PritamPalit-official/Mandi-Price-Monitor)
+- No recent activity found.
 <!--END_SECTION:activity-->
 
 <br>
