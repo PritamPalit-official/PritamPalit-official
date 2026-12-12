@@ -240,8 +240,10 @@ To ensure high-quality, structured development and adhere to industry standard c
 
 ## ⚡ Recent Activity
 <!--START_SECTION:activity-->
+- 🌿 Created branch `main` in [PritamPalit-official/automated-mis-reconciliation-engine](https://github.com/PritamPalit-official/automated-mis-reconciliation-engine)
+- 🌿 Created branch `master` in [PritamPalit-official/FlipItNews-NLP-Classification](https://github.com/PritamPalit-official/FlipItNews-NLP-Classification)
+- 🌿 Created branch `main` in [PritamPalit-official/Porter-NN-Regression](https://github.com/PritamPalit-official/Porter-NN-Regression)
 - 🌿 Created branch `master` in [PritamPalit-official/mandi-data-quality](https://github.com/PritamPalit-official/mandi-data-quality)
-- 🌿 Created branch `master` in [PritamPalit-official/Mandi-Price-Monitor](https://github.com/PritamPalit-official/Mandi-Price-Monitor)
 <!--END_SECTION:activity-->
 
 <br>
