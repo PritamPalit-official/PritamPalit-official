@@ -240,11 +240,11 @@ To ensure high-quality, structured development and adhere to industry standard c
 
 ## ⚡ Recent Activity
 <!--START_SECTION:activity-->
-- 🌿 Created branch `main` in [PritamPalit-official/wfm-capacity-shrinkage-planner](https://github.com/PritamPalit-official/wfm-capacity-shrinkage-planner)
-- 🌿 Created branch `main` in [PritamPalit-official/clinical-lab-westgard-qc-pipeline](https://github.com/PritamPalit-official/clinical-lab-westgard-qc-pipeline)
-- 🌿 Created branch `main` in [PritamPalit-official/ga4-dbt-clickstream-warehouse](https://github.com/PritamPalit-official/ga4-dbt-clickstream-warehouse)
-- 🌿 Created branch `main` in [PritamPalit-official/hospital-er-triage-cockpit](https://github.com/PritamPalit-official/hospital-er-triage-cockpit)
-- 🌿 Created branch `main` in [PritamPalit-official/banking-nim-alm-rls-cockpit](https://github.com/PritamPalit-official/banking-nim-alm-rls-cockpit)
+- 🌿 Created branch `main` in [PritamPalit-official/dynamic-markdown-slsqp-optimizer](https://github.com/PritamPalit-official/dynamic-markdown-slsqp-optimizer)
+- 🌿 Created branch `main` in [PritamPalit-official/polars-clickstream-markov-miner](https://github.com/PritamPalit-official/polars-clickstream-markov-miner)
+- 🌿 Created branch `main` in [PritamPalit-official/clinical-trial-enrollment-evm-tracker](https://github.com/PritamPalit-official/clinical-trial-enrollment-evm-tracker)
+- 🌿 Created branch `main` in [PritamPalit-official/global-maritime-port-congestion-cockpit](https://github.com/PritamPalit-official/global-maritime-port-congestion-cockpit)
+- 🌿 Created branch `main` in [PritamPalit-official/marketplace-seller-quality-wardrobing-cockpit](https://github.com/PritamPalit-official/marketplace-seller-quality-wardrobing-cockpit)
 <!--END_SECTION:activity-->
 
 <br>
