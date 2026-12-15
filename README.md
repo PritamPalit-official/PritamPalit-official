@@ -271,19 +271,21 @@ To ensure high-quality, structured development and adhere to industry standard c
     <tr>
       <td>
         <b><a href="https://github.com/PritamPalit-official/ga4-dbt-clickstream-warehouse">1. GA4 Nested Clickstream &amp; Funnel Warehouse</a></b><br>
-        <a href="https://pritampalit-official.github.io/ga4-dbt-clickstream-warehouse/">Live Portal</a> ·
-        <a href="https://pritampalit-official.github.io/ga4-dbt-clickstream-warehouse/dbt_docs.html">dbt Docs DAG</a> ·
+        <a href="https://ga4-dbt-clickstream-warehouse-o7gerpcu53kspldqwbgble.streamlit.app/">Live App</a> ·
+        <a href="https://pritampalit-official.github.io/ga4-dbt-clickstream-warehouse/">Portal</a> ·
+        <a href="https://pritampalit-official.github.io/ga4-dbt-clickstream-warehouse/dbt_docs.html">dbt Docs</a> ·
         <a href="https://github.com/PritamPalit-official/ga4-dbt-clickstream-warehouse/releases/tag/v1.0.0">v1.0.0</a>
       </td>
       <td>
         <code>Google BigQuery</code> · <code>dbt-core</code> · <code>DuckDB</code> · <code>FastAPI</code> · <code>Docker</code> · <code>PSI Drift</code>
       </td>
-      <td>Modeled <b>60,000</b> nested GA4 events across <b>90</b> shards using scalar <code>UNNEST(event_params)</code>, incremental <code>dbt</code> marts (<b>5/5</b> models, <b>16/16</b> dbt tests, <b>$161,047.69</b> reconciled to <code>$0.00</code> diff), and a BigQuery JSONL adapter. Achieved <b>92.38%</b> pruning savings, <b>236,304 events/s</b> DuckDB scale throughput, and a <b>39.89 pp</b> Mobile vs. Desktop checkout gap (<b>15</b> pytest / <b>95%</b> coverage, Docker CI &amp; live <code>dbt Docs</code>).</td>
+      <td>Modeled <b>60,000</b> nested GA4 events across <b>90</b> shards using scalar <code>UNNEST(event_params)</code>, incremental <code>dbt</code> marts (<b>5/5</b> models, <b>16/16</b> dbt tests, <b>$161,047.69</b> reconciled to <code>$0.00</code> diff), and a BigQuery JSONL adapter. Achieved <b>92.38%</b> pruning savings, <b>236,304 events/s</b> DuckDB scale throughput, and a <b>39.89 pp</b> Mobile vs. Desktop checkout gap (<b>16</b> pytest / <b>95%</b> coverage, Docker CI &amp; live Streamlit + <code>dbt Docs</code>).</td>
     </tr>
     <tr>
       <td>
         <b><a href="https://github.com/PritamPalit-official/synthea-care-gap-clinical-cockpit">2. Synthea Patient Care-Gap Clinical Cockpit</a></b><br>
-        <a href="https://pritampalit-official.github.io/synthea-care-gap-clinical-cockpit/">Live Portal</a> ·
+        <a href="https://le2dmtj8tfqccgaxxspqcb.streamlit.app/">Live App</a> ·
+        <a href="https://pritampalit-official.github.io/synthea-care-gap-clinical-cockpit/">Portal</a> ·
         <a href="https://github.com/PritamPalit-official/synthea-care-gap-clinical-cockpit/releases/tag/v1.0.0">v1.0.0</a>
       </td>
       <td>
@@ -294,7 +296,8 @@ To ensure high-quality, structured development and adhere to industry standard c
     <tr>
       <td>
         <b><a href="https://github.com/PritamPalit-official/banking-nim-alm-rls-cockpit">3. Banking Treasury NIM, ALM &amp; RLS Cockpit</a></b><br>
-        <a href="https://pritampalit-official.github.io/banking-nim-alm-rls-cockpit/">Live Portal</a> ·
+        <a href="https://cwgwpzcv2mvgmgwyrry85n.streamlit.app/">Live App</a> ·
+        <a href="https://pritampalit-official.github.io/banking-nim-alm-rls-cockpit/">Portal</a> ·
         <a href="https://github.com/PritamPalit-official/banking-nim-alm-rls-cockpit/releases/tag/v1.0.0">v1.0.0</a>
       </td>
       <td>
@@ -305,7 +308,8 @@ To ensure high-quality, structured development and adhere to industry standard c
     <tr>
       <td>
         <b><a href="https://github.com/PritamPalit-official/ab-uplift-toolkit">4. A/B Test, CUPED &amp; Uplift Analytics Platform</a></b><br>
-        <a href="https://pritampalit-official.github.io/ab-uplift-toolkit/">Live Portal</a> ·
+        <a href="https://ab-uplift-toolkit-mefrubkacbab6qmllzsltn.streamlit.app/">Live App</a> ·
+        <a href="https://pritampalit-official.github.io/ab-uplift-toolkit/">Portal</a> ·
         <a href="https://github.com/PritamPalit-official/ab-uplift-toolkit/releases/tag/v1.0.0">v1.0.0</a>
       </td>
       <td>
@@ -316,7 +320,8 @@ To ensure high-quality, structured development and adhere to industry standard c
     <tr>
       <td>
         <b><a href="https://github.com/PritamPalit-official/automated-mis-reconciliation-engine">5. Automated Monthly MIS Close &amp; Audit API</a></b><br>
-        <a href="https://pritampalit-official.github.io/automated-mis-reconciliation-engine/">Live Portal</a> ·
+        <a href="https://automated-mis-reconciliation-engine-ccfkrmycrukztfwptacki6.streamlit.app/">Live App</a> ·
+        <a href="https://pritampalit-official.github.io/automated-mis-reconciliation-engine/">Portal</a> ·
         <a href="https://github.com/PritamPalit-official/automated-mis-reconciliation-engine/releases/tag/v1.0.0">v1.0.0</a>
       </td>
       <td>
