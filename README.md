@@ -41,8 +41,9 @@
   <br>
 
 #### 🏢 **Sales & Data Analyst** @ **HDFC Life** *(Jan 2024 – Oct 2024)*
-- 📊 **Automated Excel-based KPI dashboards** using Pivot Tables and Power Query, analyzing retention data across 4 regional teams and reducing KPI reporting time by **30%**.
-- 🔍 **Analyzed and synthesized 10,000+ sales and customer records** to identify 3 high-value lead segments, translating findings into actionable insights that increased lead qualification by **12%** and reduced ad-hoc reporting requests by **30%**.
+- 📊 **Automated Excel KPI dashboards** using Pivot Tables and Power Query, reducing reporting cycles by **30%** and saving **5+ hours per week**.
+- 🔍 **Segmented customer transaction records (10,000+)** using SQL to identify 3 high-value lead targets, increasing qualification rates by **12%**.
+- 🛠️ **Developed self-service dashboards**, cutting ad-hoc reporting requests by **40%** for 20+ stakeholders.
 
 #### 🏢 **Social Media & Data Analyst Intern** @ **Coding Ninjas** *(Jun 2022 – Dec 2022)*
 - 📈 **Analyzed campaign performance and conducted A/B testing** across 12+ campaigns, using data-driven insights to improve digital engagement by **20%**, increase CTR by **15%**, and reduce CPA by **10%**.
@@ -256,64 +257,60 @@ To ensure high-quality, structured development and adhere to industry standard c
 
 <br>
 
-## 🚀 Featured Project Portfolio
+## 🚀 Top 5 Flagship Projects (Level 5 Production CI · Verified Metrics)
 
 <table width="100%">
   <thead>
     <tr>
-      <th width="30%" align="left">📌 Project</th>
-      <th width="30%" align="left">🛠️ Tech Stack</th>
-      <th width="40%" align="left">💡 Business Solution &amp; Impact</th>
+      <th width="28%" align="left">📌 Flagship Repository</th>
+      <th width="27%" align="left">🛠️ Production Stack</th>
+      <th width="45%" align="left">💡 Problem, Architecture &amp; Verified Decision Impact</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><b><a href="https://github.com/PritamPalit-official/Mandi-Price-Monitor">Fresh-Produce Price-Risk Monitor</a></b></td>
+      <td><b><a href="https://github.com/PritamPalit-official/ga4-dbt-clickstream-warehouse">1. GA4 Nested Clickstream &amp; Funnel Warehouse</a></b></td>
       <td>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/DuckDB_SQL-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB" />
-        <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
+        <code>Google BigQuery</code> · <code>dbt-core</code> · <code>DuckDB</code> · <code>sqlfluff</code> · <code>PSI Drift</code>
       </td>
-      <td>Chunked Python ETL validating 158k+ APMC records into 105k+ market-days; authored 7 SQL window views, 68-month backtest, and 5-page Power BI procurement dashboard.</td>
+      <td>Modeled <b>60,000</b> nested GA4 events across <b>90</b> daily shards using scalar <code>UNNEST(event_params)</code> and incremental <code>dbt</code> marts (<b>5/5</b> models, <b>16/16</b> dbt tests, <b>$161,047.69</b> revenue reconciled to <code>$0.00</code> diff). Achieved <b>92.38%</b> shard pruning reduction, isolated a <b>39.89 pp</b> Mobile vs. Desktop checkout gap (<code>27.76%</code> vs. <code>67.65%</code>), and enforced PSI shard drift &amp; freshness SLAs.</td>
     </tr>
     <tr>
-      <td><b><a href="https://github.com/PritamPalit-official/ab-uplift-toolkit">A/B Test &amp; Uplift Analytics Toolkit</a></b></td>
+      <td><b><a href="https://github.com/PritamPalit-official/synthea-care-gap-clinical-cockpit">2. Synthea Patient Care-Gap Clinical Cockpit</a></b></td>
       <td>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/SciPy_Stats-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
-        <img src="https://img.shields.io/badge/Causal_ML-2ECC71?style=flat-square" alt="Causal ML" />
+        <code>Tableau Public</code> · <code>Nested LODs</code> · <code>DuckDB SQL</code> · <code>Pydantic v2</code> · <code>PSI</code>
       </td>
-      <td>Unit-tested (26 pytest tests) experimentation suite with SRM checks, CUPED (48.8% variance reduction), Holm/BH corrections, Two-Part spend model, and Qini uplift curves.</td>
+      <td>Built longitudinal EHR episodes across <b>60,000</b> encounters (<b>6,500</b> patients) with nested <code>{FIXED}/{INCLUDE}</code> LODs exposing <b>+18.56 pp</b> repeat-visit HbA1c distortion (<code>29.06%</code> true vs. <code>47.62%</code> naive). Shipped Pydantic LOINC contracts (<code>100%</code> pass), Care-Gap PSI checks, and an outreach simulator projecting <b>1,705.8</b> ER visits avoided (<b>$4.76M</b> saved; <b>94.38%</b> test coverage).</td>
     </tr>
     <tr>
-      <td><b><a href="https://github.com/PritamPalit-official/mandi-data-quality">27-Rule SQL Data-Quality Audit Engine</a></b></td>
+      <td><b><a href="https://github.com/PritamPalit-official/banking-nim-alm-rls-cockpit">3. Banking Treasury NIM, ALM &amp; RLS Cockpit</a></b></td>
       <td>
-        <img src="https://img.shields.io/badge/DuckDB_SQL-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest" />
+        <code>Power BI (PL-300)</code> · <code>DAX Calc Groups</code> · <code>FastAPI</code> · <code>Docker</code> · <code>FDIC API</code>
       </td>
-      <td>Metadata-driven 27-rule SQL engine verified against an independent Pandas oracle on 26 planted defect types (13 tests); cuts mean distortion by 9.1%–16.8% via <code>clean_prices</code>.</td>
+      <td>Engineered an <b>80</b>-bank ALM Star Schema with Tabular Editor Calculation Groups, Deposit Beta shock measures (<code>0.25</code> CASA vs. <code>0.75</code> Wholesale), <code>USERPRINCIPALNAME()</code> Dynamic RLS, a live FDIC BankFind <code>httpx</code> connector, and a FastAPI/Docker RLS service. Quantified <b>+59.45 bps</b> Retail-CASA NIM expansion vs. <b>-25.93 bps</b> Wholesale compression at <code>+200 bps</code> (<b>94.93%</b> test coverage).</td>
     </tr>
     <tr>
-      <td><b><a href="https://github.com/PritamPalit-official/TARGET_BUSINESS_CASE_STUDY">Target Brazil E-Commerce Analytics</a></b></td>
+      <td><b><a href="https://github.com/PritamPalit-official/ab-uplift-toolkit">4. A/B Test, CUPED &amp; Uplift Analytics Platform</a></b></td>
       <td>
-        <img src="https://img.shields.io/badge/SQL-00758F?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
-        <img src="https://img.shields.io/badge/Google_BigQuery-669DF2?style=flat-square&logo=google-cloud&logoColor=white" alt="BigQuery" />
-        <img src="https://img.shields.io/badge/Operations-D35400?style=flat-square" alt="Operations" />
+        <code>Python</code> · <code>SciPy</code> · <code>Scikit-Learn</code> · <code>FastAPI</code> · <code>Docker</code> · <code>PSI/SRM</code>
       </td>
-      <td>Analyzed 10,000 e-commerce orders across 4 relational tables in SQLite/BigQuery SQL, uncovering regional delivery vs. estimate gaps, AM/PA freight outliers, and 70%+ credit-card installment patterns.</td>
+      <td>Audited <b>64,000</b> real Hillstrom campaign users across <b>36</b> pytest checks (<b>87.7%</b> coverage) with SRM sequential chi-square monitoring, CUPED (<b>48.8%</b> variance reduction at <code>ρ=0.7</code>), Holm/BH multiplicity, Two-Part spend modeling, and T/S-Learner uplift scoring (<b>187.77</b> Qini AUC). Deployed FastAPI <code>/policy/recommend</code> &amp; <code>/cuped/variance-reduction</code> endpoints plus covariate PSI guardrails.</td>
     </tr>
     <tr>
-      <td><b><a href="https://github.com/PritamPalit-official/Delhivery-Feature-Engineering">Delhivery Logistics Feature Engineering</a></b></td>
+      <td><b><a href="https://github.com/PritamPalit-official/automated-mis-reconciliation-engine">5. Automated Monthly MIS Close &amp; Audit API</a></b></td>
       <td>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Feature_Engineering-238636?style=flat-square" alt="Feature Engineering" />
-        <img src="https://img.shields.io/badge/Logistics-7F8C8D?style=flat-square" alt="Logistics" />
+        <code>DuckDB SQL</code> · <code>OpenPyXL</code> · <code>FastAPI</code> · <code>Pydantic v2</code> · <code>Docker</code>
       </td>
-      <td>Cleaned &amp; aggregated 144,867 raw logistics rows across 14,817 trips &amp; 26,368 OD legs; performed outlier treatment and hypothesis tests on actual vs. OSRM delivery times.</td>
+      <td>Automated 3-way ERP–Gateway–Bank reconciliation across <b>15,600</b> orders (<b>46,776</b> contract-validated ledger lines) with an exact <code>0.0</code>-residual Price-Volume-Mix margin waterfall, MoM discount-leakage PSI alerting, a 4-sheet Excel MIS pack, and FastAPI audit endpoints. Flagged <b>112</b> exceptions (<b>INR 1.26L</b> exposure) and attributed <b>-INR 19.35L</b> MoM margin drop (<b>97.78%</b> test coverage).</td>
     </tr>
   </tbody>
 </table>
+
+### 🎯 Additional Specialized Flagships (Across 64 Public Repositories)
+- **Risk &amp; Credit:** [`fintech-credit-scorecard-optimizer`](https://github.com/PritamPalit-official/fintech-credit-scorecard-optimizer) (Monotonic WoE/IV, KS `61.0%`, `300–850` scorecard) · [`payment-fraud-velocity-engine`](https://github.com/PritamPalit-official/payment-fraud-velocity-engine) (`PR-AUC 0.956`, 3-queue cost optimizer) · [`healthcare-siu-fraud-network`](https://github.com/PritamPalit-official/healthcare-siu-fraud-network) (`Benford MAD` + `NetworkX` collusion graph)
+- **Causal &amp; Experimentation:** [`psm-doubly-robust-causal-engine`](https://github.com/PritamPalit-official/psm-doubly-robust-causal-engine) (AIPW + Rosenbaum bounds) · [`did-synthetic-control-causal-engine`](https://github.com/PritamPalit-official/did-synthetic-control-causal-engine) (Two-Way FE DiD + SCM) · [`contextual-mab-thompson-allocator`](https://github.com/PritamPalit-official/contextual-mab-thompson-allocator) (`-95.4%` regret vs. A/B)
+- **SQL Warehouses &amp; BI:** [`bfsi-persistency-retention-engine`](https://github.com/PritamPalit-official/bfsi-persistency-retention-engine) · [`instacart-basket-cadence-warehouse`](https://github.com/PritamPalit-official/instacart-basket-cadence-warehouse) · [`retail-promo-rls-cockpit`](https://github.com/PritamPalit-official/retail-promo-rls-cockpit) · [`hospital-er-triage-cockpit`](https://github.com/PritamPalit-official/hospital-er-triage-cockpit)
+- **Excel, Supply Chain &amp; Diagnostics:** [`clinical-lab-westgard-qc-pipeline`](https://github.com/PritamPalit-official/clinical-lab-westgard-qc-pipeline) · [`retail-price-elasticity-simulator`](https://github.com/PritamPalit-official/retail-price-elasticity-simulator) · [`b2b-pipeline-velocity-revops-engine`](https://github.com/PritamPalit-official/b2b-pipeline-velocity-revops-engine) · [`fda-adverse-recall-warehouse`](https://github.com/PritamPalit-official/fda-adverse-recall-warehouse)
 
 <br>
 
