@@ -284,12 +284,13 @@ To ensure high-quality, structured development and adhere to industry standard c
     <tr>
       <td>
         <b><a href="https://github.com/PritamPalit-official/synthea-care-gap-clinical-cockpit">2. Synthea Patient Care-Gap Clinical Cockpit</a></b><br>
+        <a href="https://public.tableau.com/app/profile/pritam.palit/viz/synthea_care_gap_cockpit/SyntheaCare-GapClinicalCockpit">Tableau Public</a> ·
         <a href="https://le2dmtj8tfqccgaxxspqcb.streamlit.app/">Live App</a> ·
         <a href="https://pritampalit-official.github.io/synthea-care-gap-clinical-cockpit/">Portal</a> ·
         <a href="https://github.com/PritamPalit-official/synthea-care-gap-clinical-cockpit/releases/tag/v1.0.0">v1.0.0</a>
       </td>
       <td>
-        <code>Tableau (.twb)</code> · <code>Nested LODs</code> · <code>DuckDB</code> · <code>FastAPI</code> · <code>Pydantic v2</code> · <code>Docker</code>
+        <code>Tableau Public</code> · <code>Nested LODs</code> · <code>DuckDB</code> · <code>FastAPI</code> · <code>Pydantic v2</code> · <code>Docker</code>
       </td>
       <td>Built longitudinal EHR episodes across <b>60,000</b> encounters (<b>6,500</b> patients) with nested <code>{FIXED}/{INCLUDE}</code> LODs exposing <b>+18.56 pp</b> repeat-visit HbA1c distortion (<code>29.06%</code> true vs. <code>47.62%</code> naive). Shipped MITRE Synthea CSV loader, Pydantic LOINC contracts (<code>100%</code> pass), FastAPI ROI simulator (<b>1,705.8</b> ER visits avoided / <b>$4.76M</b> saved), Care-Gap PSI checks, and printable clinical audit reports (<b>13</b> pytest / <b>93.87%</b> coverage).</td>
     </tr>
