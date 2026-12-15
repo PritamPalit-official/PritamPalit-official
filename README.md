@@ -257,51 +257,72 @@ To ensure high-quality, structured development and adhere to industry standard c
 
 <br>
 
-## 🚀 Top 5 Flagship Projects (Level 5 Production CI · Verified Metrics)
+## 🚀 Top 5 Flagship Projects (Level 10 Production CI · Live Portals · Verified Metrics)
 
 <table width="100%">
   <thead>
     <tr>
-      <th width="28%" align="left">📌 Flagship Repository</th>
+      <th width="28%" align="left">📌 Flagship Repository &amp; Live Portal</th>
       <th width="27%" align="left">🛠️ Production Stack</th>
       <th width="45%" align="left">💡 Problem, Architecture &amp; Verified Decision Impact</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><b><a href="https://github.com/PritamPalit-official/ga4-dbt-clickstream-warehouse">1. GA4 Nested Clickstream &amp; Funnel Warehouse</a></b></td>
       <td>
-        <code>Google BigQuery</code> · <code>dbt-core</code> · <code>DuckDB</code> · <code>sqlfluff</code> · <code>PSI Drift</code>
+        <b><a href="https://github.com/PritamPalit-official/ga4-dbt-clickstream-warehouse">1. GA4 Nested Clickstream &amp; Funnel Warehouse</a></b><br>
+        <a href="https://pritampalit-official.github.io/ga4-dbt-clickstream-warehouse/">Live Portal</a> ·
+        <a href="https://pritampalit-official.github.io/ga4-dbt-clickstream-warehouse/dbt_docs.html">dbt Docs DAG</a> ·
+        <a href="https://github.com/PritamPalit-official/ga4-dbt-clickstream-warehouse/releases/tag/v1.0.0">v1.0.0</a>
       </td>
-      <td>Modeled <b>60,000</b> nested GA4 events across <b>90</b> daily shards using scalar <code>UNNEST(event_params)</code> and incremental <code>dbt</code> marts (<b>5/5</b> models, <b>16/16</b> dbt tests, <b>$161,047.69</b> revenue reconciled to <code>$0.00</code> diff). Achieved <b>92.38%</b> shard pruning reduction, isolated a <b>39.89 pp</b> Mobile vs. Desktop checkout gap (<code>27.76%</code> vs. <code>67.65%</code>), and enforced PSI shard drift &amp; freshness SLAs.</td>
+      <td>
+        <code>Google BigQuery</code> · <code>dbt-core</code> · <code>DuckDB</code> · <code>FastAPI</code> · <code>Docker</code> · <code>PSI Drift</code>
+      </td>
+      <td>Modeled <b>60,000</b> nested GA4 events across <b>90</b> shards using scalar <code>UNNEST(event_params)</code>, incremental <code>dbt</code> marts (<b>5/5</b> models, <b>16/16</b> dbt tests, <b>$161,047.69</b> reconciled to <code>$0.00</code> diff), and a BigQuery JSONL adapter. Achieved <b>92.38%</b> pruning savings, <b>236,304 events/s</b> DuckDB scale throughput, and a <b>39.89 pp</b> Mobile vs. Desktop checkout gap (<b>15</b> pytest / <b>95%</b> coverage, Docker CI &amp; live <code>dbt Docs</code>).</td>
     </tr>
     <tr>
-      <td><b><a href="https://github.com/PritamPalit-official/synthea-care-gap-clinical-cockpit">2. Synthea Patient Care-Gap Clinical Cockpit</a></b></td>
       <td>
-        <code>Tableau Public</code> · <code>Nested LODs</code> · <code>DuckDB SQL</code> · <code>Pydantic v2</code> · <code>PSI</code>
+        <b><a href="https://github.com/PritamPalit-official/synthea-care-gap-clinical-cockpit">2. Synthea Patient Care-Gap Clinical Cockpit</a></b><br>
+        <a href="https://pritampalit-official.github.io/synthea-care-gap-clinical-cockpit/">Live Portal</a> ·
+        <a href="https://github.com/PritamPalit-official/synthea-care-gap-clinical-cockpit/releases/tag/v1.0.0">v1.0.0</a>
       </td>
-      <td>Built longitudinal EHR episodes across <b>60,000</b> encounters (<b>6,500</b> patients) with nested <code>{FIXED}/{INCLUDE}</code> LODs exposing <b>+18.56 pp</b> repeat-visit HbA1c distortion (<code>29.06%</code> true vs. <code>47.62%</code> naive). Shipped Pydantic LOINC contracts (<code>100%</code> pass), Care-Gap PSI checks, and an outreach simulator projecting <b>1,705.8</b> ER visits avoided (<b>$4.76M</b> saved; <b>94.38%</b> test coverage).</td>
+      <td>
+        <code>Tableau (.twb)</code> · <code>Nested LODs</code> · <code>DuckDB</code> · <code>FastAPI</code> · <code>Pydantic v2</code> · <code>Docker</code>
+      </td>
+      <td>Built longitudinal EHR episodes across <b>60,000</b> encounters (<b>6,500</b> patients) with nested <code>{FIXED}/{INCLUDE}</code> LODs exposing <b>+18.56 pp</b> repeat-visit HbA1c distortion (<code>29.06%</code> true vs. <code>47.62%</code> naive). Shipped MITRE Synthea CSV loader, Pydantic LOINC contracts (<code>100%</code> pass), FastAPI ROI simulator (<b>1,705.8</b> ER visits avoided / <b>$4.76M</b> saved), Care-Gap PSI checks, and printable clinical audit reports (<b>13</b> pytest / <b>93.87%</b> coverage).</td>
     </tr>
     <tr>
-      <td><b><a href="https://github.com/PritamPalit-official/banking-nim-alm-rls-cockpit">3. Banking Treasury NIM, ALM &amp; RLS Cockpit</a></b></td>
       <td>
-        <code>Power BI (PL-300)</code> · <code>DAX Calc Groups</code> · <code>FastAPI</code> · <code>Docker</code> · <code>FDIC API</code>
+        <b><a href="https://github.com/PritamPalit-official/banking-nim-alm-rls-cockpit">3. Banking Treasury NIM, ALM &amp; RLS Cockpit</a></b><br>
+        <a href="https://pritampalit-official.github.io/banking-nim-alm-rls-cockpit/">Live Portal</a> ·
+        <a href="https://github.com/PritamPalit-official/banking-nim-alm-rls-cockpit/releases/tag/v1.0.0">v1.0.0</a>
       </td>
-      <td>Engineered an <b>80</b>-bank ALM Star Schema with Tabular Editor Calculation Groups, Deposit Beta shock measures (<code>0.25</code> CASA vs. <code>0.75</code> Wholesale), <code>USERPRINCIPALNAME()</code> Dynamic RLS, a live FDIC BankFind <code>httpx</code> connector, and a FastAPI/Docker RLS service. Quantified <b>+59.45 bps</b> Retail-CASA NIM expansion vs. <b>-25.93 bps</b> Wholesale compression at <code>+200 bps</code> (<b>94.93%</b> test coverage).</td>
+      <td>
+        <code>Power BI (TOM)</code> · <code>DAX Calc Groups</code> · <code>FastAPI</code> · <code>Docker</code> · <code>FDIC API</code>
+      </td>
+      <td>Engineered an <b>80</b>-bank ALM Star Schema (synced <code>model.bim</code>, Tabular Editor calc groups, <code>USERPRINCIPALNAME()</code> RLS), live <b>5-quarter</b> FDIC Call Report persistence (<b>84</b> banks / <b>2,000</b> rows), and HMAC-protected FastAPI endpoints. Quantified Basel III EVE/NII shocks including <b>+59.45 bps</b> Retail-CASA expansion vs. <b>-25.93 bps</b> Wholesale compression at <code>+200 bps</code> plus 2s10s curve twists at <b>302.9k rows/s</b> (<b>14</b> pytest / <b>95.30%</b> coverage).</td>
     </tr>
     <tr>
-      <td><b><a href="https://github.com/PritamPalit-official/ab-uplift-toolkit">4. A/B Test, CUPED &amp; Uplift Analytics Platform</a></b></td>
       <td>
-        <code>Python</code> · <code>SciPy</code> · <code>Scikit-Learn</code> · <code>FastAPI</code> · <code>Docker</code> · <code>PSI/SRM</code>
+        <b><a href="https://github.com/PritamPalit-official/ab-uplift-toolkit">4. A/B Test, CUPED &amp; Uplift Analytics Platform</a></b><br>
+        <a href="https://pritampalit-official.github.io/ab-uplift-toolkit/">Live Portal</a> ·
+        <a href="https://github.com/PritamPalit-official/ab-uplift-toolkit/releases/tag/v1.0.0">v1.0.0</a>
       </td>
-      <td>Audited <b>64,000</b> real Hillstrom campaign users across <b>36</b> pytest checks (<b>87.7%</b> coverage) with SRM sequential chi-square monitoring, CUPED (<b>48.8%</b> variance reduction at <code>ρ=0.7</code>), Holm/BH multiplicity, Two-Part spend modeling, and T/S-Learner uplift scoring (<b>187.77</b> Qini AUC). Deployed FastAPI <code>/policy/recommend</code> &amp; <code>/cuped/variance-reduction</code> endpoints plus covariate PSI guardrails.</td>
+      <td>
+        <code>Python</code> · <code>SciPy</code> · <code>Scikit-Learn</code> · <code>FastAPI</code> · <code>Docker</code> · <code>mSPRT/PSI</code>
+      </td>
+      <td>Audited <b>64,000</b> real Hillstrom users across <b>44</b> pytest checks (<b>90.0%</b> coverage) with Always-Valid <b>mSPRT</b> &amp; O'Brien-Fleming sequential early stopping (stop at checkpoint <b>7</b>), CUPED (<b>48.8%</b> variance reduction), Holm/BH multiplicity, Two-Part spend modeling, and T/S-Learner uplift scoring (<b>187.77</b> Qini AUC). Deployed FastAPI batch scoring (<b>100k rows in 31.6 ms</b>) and CSV-upload UI.</td>
     </tr>
     <tr>
-      <td><b><a href="https://github.com/PritamPalit-official/automated-mis-reconciliation-engine">5. Automated Monthly MIS Close &amp; Audit API</a></b></td>
+      <td>
+        <b><a href="https://github.com/PritamPalit-official/automated-mis-reconciliation-engine">5. Automated Monthly MIS Close &amp; Audit API</a></b><br>
+        <a href="https://pritampalit-official.github.io/automated-mis-reconciliation-engine/">Live Portal</a> ·
+        <a href="https://github.com/PritamPalit-official/automated-mis-reconciliation-engine/releases/tag/v1.0.0">v1.0.0</a>
+      </td>
       <td>
         <code>DuckDB SQL</code> · <code>OpenPyXL</code> · <code>FastAPI</code> · <code>Pydantic v2</code> · <code>Docker</code>
       </td>
-      <td>Automated 3-way ERP–Gateway–Bank reconciliation across <b>15,600</b> orders (<b>46,776</b> contract-validated ledger lines) with an exact <code>0.0</code>-residual Price-Volume-Mix margin waterfall, MoM discount-leakage PSI alerting, a 4-sheet Excel MIS pack, and FastAPI audit endpoints. Flagged <b>112</b> exceptions (<b>INR 1.26L</b> exposure) and attributed <b>-INR 19.35L</b> MoM margin drop (<b>97.78%</b> test coverage).</td>
+      <td>Automated 3-way ERP–Gateway–Bank close across <b>15,600</b> orders (<b>46,776</b> contract-validated lines at <b>214.6k orders/s</b>) with an exact <code>0.0</code>-residual PVM margin waterfall, append-only DuckDB exception audit trail (<code>OPEN→CLEARED</code>), MoM discount PSI alerting, CSV/XLSX close portal, 4-sheet Excel MIS pack, and FastAPI audit endpoints. Flagged <b>112</b> breaks (<b>INR 1.26L</b>) and <b>-INR 19.35L</b> margin drop (<b>14</b> pytest / <b>94.73%</b> coverage).</td>
     </tr>
   </tbody>
 </table>
