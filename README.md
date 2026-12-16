@@ -271,6 +271,7 @@ To ensure high-quality, structured development and adhere to industry standard c
     <tr>
       <td>
         <b><a href="https://github.com/PritamPalit-official/ga4-dbt-clickstream-warehouse">1. GA4 Nested Clickstream &amp; Funnel Warehouse</a></b><br>
+        <a href="https://public.tableau.com/app/profile/pritam.palit/viz/ga4_clickstream_cockpit/GA4ClickstreamFunnelWarehouse">Tableau Public</a> ·
         <a href="https://ga4-dbt-clickstream-warehouse-o7gerpcu53kspldqwbgble.streamlit.app/">Live App</a> ·
         <a href="https://pritampalit-official.github.io/ga4-dbt-clickstream-warehouse/">Portal</a> ·
         <a href="https://pritampalit-official.github.io/ga4-dbt-clickstream-warehouse/dbt_docs.html">dbt Docs</a> ·
@@ -297,6 +298,7 @@ To ensure high-quality, structured development and adhere to industry standard c
     <tr>
       <td>
         <b><a href="https://github.com/PritamPalit-official/banking-nim-alm-rls-cockpit">3. Banking Treasury NIM, ALM &amp; RLS Cockpit</a></b><br>
+        <a href="https://public.tableau.com/app/profile/pritam.palit/viz/banking_nim_alm_cockpit/BankingTreasuryNIMALMCockpit">Tableau Public</a> ·
         <a href="https://cwgwpzcv2mvgmgwyrry85n.streamlit.app/">Live App</a> ·
         <a href="https://pritampalit-official.github.io/banking-nim-alm-rls-cockpit/">Portal</a> ·
         <a href="https://github.com/PritamPalit-official/banking-nim-alm-rls-cockpit/releases/tag/v1.0.0">v1.0.0</a>
@@ -309,6 +311,7 @@ To ensure high-quality, structured development and adhere to industry standard c
     <tr>
       <td>
         <b><a href="https://github.com/PritamPalit-official/ab-uplift-toolkit">4. A/B Test, CUPED &amp; Uplift Analytics Platform</a></b><br>
+        <a href="https://public.tableau.com/app/profile/pritam.palit/viz/ab_uplift_cockpit/ABTestmSPRTUpliftCockpit">Tableau Public</a> ·
         <a href="https://ab-uplift-toolkit-mefrubkacbab6qmllzsltn.streamlit.app/">Live App</a> ·
         <a href="https://pritampalit-official.github.io/ab-uplift-toolkit/">Portal</a> ·
         <a href="https://github.com/PritamPalit-official/ab-uplift-toolkit/releases/tag/v1.0.0">v1.0.0</a>
@@ -321,6 +324,7 @@ To ensure high-quality, structured development and adhere to industry standard c
     <tr>
       <td>
         <b><a href="https://github.com/PritamPalit-official/automated-mis-reconciliation-engine">5. Automated Monthly MIS Close &amp; Audit API</a></b><br>
+        <a href="https://public.tableau.com/app/profile/pritam.palit/viz/automated_mis_close_cockpit/AutomatedMonthlyMISCloseCockpit">Tableau Public</a> ·
         <a href="https://automated-mis-reconciliation-engine-ccfkrmycrukztfwptacki6.streamlit.app/">Live App</a> ·
         <a href="https://pritampalit-official.github.io/automated-mis-reconciliation-engine/">Portal</a> ·
         <a href="https://github.com/PritamPalit-official/automated-mis-reconciliation-engine/releases/tag/v1.0.0">v1.0.0</a>
@@ -343,11 +347,11 @@ To ensure high-quality, structured development and adhere to industry standard c
 <summary><b>🚀 All 44 Live Streamlit Cloud Apps (Direct Interactive Directory)</b></summary>
 
 #### Production Top 5 Flagships (`5`)
-1. **GA4 Nested Clickstream &amp; Funnel Warehouse** — [Live App](https://ga4-dbt-clickstream-warehouse-o7gerpcu53kspldqwbgble.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/ga4-dbt-clickstream-warehouse)
+1. **GA4 Nested Clickstream &amp; Funnel Warehouse** — [Live App](https://ga4-dbt-clickstream-warehouse-o7gerpcu53kspldqwbgble.streamlit.app/) · [Tableau Public](https://public.tableau.com/app/profile/pritam.palit/viz/ga4_clickstream_cockpit/GA4ClickstreamFunnelWarehouse) · [Repo](https://github.com/PritamPalit-official/ga4-dbt-clickstream-warehouse)
 2. **Synthea Patient Care-Gap Clinical Cockpit** — [Live App](https://le2dmtj8tfqccgaxxspqcb.streamlit.app/) · [Tableau Public](https://public.tableau.com/app/profile/pritam.palit/viz/synthea_care_gap_cockpit/SyntheaCare-GapClinicalCockpit) · [Repo](https://github.com/PritamPalit-official/synthea-care-gap-clinical-cockpit)
-3. **Banking Treasury NIM, ALM &amp; RLS Cockpit** — [Live App](https://cwgwpzcv2mvgmgwyrry85n.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/banking-nim-alm-rls-cockpit)
-4. **A/B Test, CUPED &amp; Uplift Analytics Platform** — [Live App](https://ab-uplift-toolkit-mefrubkacbab6qmllzsltn.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/ab-uplift-toolkit)
-5. **Automated Monthly MIS Close &amp; Audit API** — [Live App](https://automated-mis-reconciliation-engine-ccfkrmycrukztfwptacki6.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/automated-mis-reconciliation-engine)
+3. **Banking Treasury NIM, ALM &amp; RLS Cockpit** — [Live App](https://cwgwpzcv2mvgmgwyrry85n.streamlit.app/) · [Tableau Public](https://public.tableau.com/app/profile/pritam.palit/viz/banking_nim_alm_cockpit/BankingTreasuryNIMALMCockpit) · [Repo](https://github.com/PritamPalit-official/banking-nim-alm-rls-cockpit)
+4. **A/B Test, CUPED &amp; Uplift Analytics Platform** — [Live App](https://ab-uplift-toolkit-mefrubkacbab6qmllzsltn.streamlit.app/) · [Tableau Public](https://public.tableau.com/app/profile/pritam.palit/viz/ab_uplift_cockpit/ABTestmSPRTUpliftCockpit) · [Repo](https://github.com/PritamPalit-official/ab-uplift-toolkit)
+5. **Automated Monthly MIS Close &amp; Audit API** — [Live App](https://automated-mis-reconciliation-engine-ccfkrmycrukztfwptacki6.streamlit.app/) · [Tableau Public](https://public.tableau.com/app/profile/pritam.palit/viz/automated_mis_close_cockpit/AutomatedMonthlyMISCloseCockpit) · [Repo](https://github.com/PritamPalit-official/automated-mis-reconciliation-engine)
 
 #### Risk, Credit, Banking Fraud &amp; NLP (`6`)
 6. **Fintech Credit Scorecard &amp; Cutoff Optimizer** — [Live App](https://pritampalit-official-fintech-cre-appstreamlit-cutoff-app-m31xfo.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/fintech-credit-scorecard-optimizer)
