@@ -241,11 +241,7 @@ To ensure high-quality, structured development and adhere to industry standard c
 
 ## ⚡ Recent Activity
 <!--START_SECTION:activity-->
-- 🌿 Created branch `main` in [PritamPalit-official/power-grid-load-tariff-cockpit](https://github.com/PritamPalit-official/power-grid-load-tariff-cockpit)
-- 🌿 Created branch `main` in [PritamPalit-official/instacart-basket-cadence-warehouse](https://github.com/PritamPalit-official/instacart-basket-cadence-warehouse)
-- 🌿 Created branch `main` in [PritamPalit-official/delivery-sla-bottleneck-engine](https://github.com/PritamPalit-official/delivery-sla-bottleneck-engine)
-- 🌿 Created branch `main` in [PritamPalit-official/dynamic-markdown-slsqp-optimizer](https://github.com/PritamPalit-official/dynamic-markdown-slsqp-optimizer)
-- 🌿 Created branch `main` in [PritamPalit-official/polars-clickstream-markov-miner](https://github.com/PritamPalit-official/polars-clickstream-markov-miner)
+- No recent activity found.
 <!--END_SECTION:activity-->
 
 <br>
