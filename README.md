@@ -344,7 +344,7 @@ To ensure high-quality, structured development and adhere to industry standard c
 - **Excel, Supply Chain &amp; Diagnostics:** [`clinical-lab-westgard-qc-pipeline`](https://github.com/PritamPalit-official/clinical-lab-westgard-qc-pipeline) ([Live App](https://pritampalit-official-clinical-lab-westgard-qc-pipeli-app-lxbzlr.streamlit.app/)) · [`retail-price-elasticity-simulator`](https://github.com/PritamPalit-official/retail-price-elasticity-simulator) ([Live App](https://pritampalit-official-retail-price-elasticity-simulat-app-r3pcl9.streamlit.app/)) · [`b2b-pipeline-velocity-revops-engine`](https://github.com/PritamPalit-official/b2b-pipeline-velocity-revops-engine) ([Live App](https://pritampalit-official-b2b-pipeline-velocity-revops-en-app-s5glf7.streamlit.app/)) · [`fda-adverse-recall-warehouse`](https://github.com/PritamPalit-official/fda-adverse-recall-warehouse) ([Live App](https://pritampalit-official-fda-adverse-recall-warehouse-app-hhi2km.streamlit.app/))
 
 <details>
-<summary><b>🚀 All 44 Live Streamlit Cloud Apps (Direct Interactive Directory)</b></summary>
+<summary><b>🚀 All 63 Live Streamlit Cloud Apps (100% of Project Repositories Live)</b></summary>
 
 #### Production Top 5 Flagships (`5`)
 1. **GA4 Nested Clickstream &amp; Funnel Warehouse** — [Live App](https://ga4-dbt-clickstream-warehouse-o7gerpcu53kspldqwbgble.streamlit.app/) · [Tableau Public](https://public.tableau.com/app/profile/pritam.palit/viz/ga4_clickstream_cockpit/GA4ClickstreamFunnelWarehouse) · [Repo](https://github.com/PritamPalit-official/ga4-dbt-clickstream-warehouse)
@@ -401,6 +401,27 @@ To ensure high-quality, structured development and adhere to industry standard c
 42. **Power Grid Load, Renewable Mix &amp; Tariff Cockpit** — [Live App](https://pritampalit-official-power-grid-load-tariff-cockpit-app-ocqwll.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/power-grid-load-tariff-cockpit)
 43. **Predictive Maintenance &amp; Reliability Engine** — [Live App](https://pritampalit-official-predictive-maintenance-reliabil-app-lturic.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/predictive-maintenance-reliability-engine)
 44. **Contact-Center WFM Capacity &amp; Shrinkage Planner** — [Live App](https://pritampalit-official-wfm-capacity-shrinkage-planner-app-rrvanq.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/wfm-capacity-shrinkage-planner)
+
+#### Core SQL / DQ Engines &amp; Analytics Case Studies (`19`)
+45. **Fresh-Produce Mandi Price-Risk Monitor** — [Live App](https://pritampalit-official-mandi-price-monitor-app-iy0fbn.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/Mandi-Price-Monitor)
+46. **27-Rule SQL Data-Quality Audit Engine** — [Live App](https://pritampalit-official-mandi-data-quality-app-ffdsmq.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/mandi-data-quality)
+47. **Insurer Financial Monitor &amp; Reconciliation** — [Live App](https://pritampalit-official-insurer-monitor-app-cjitzp.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/Insurer-Monitor)
+48. **Target Brazil E-Commerce Operations Analytics** — [Live App](https://pritampalit-official-target-business-case-study-app-rpragh.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/TARGET_BUSINESS_CASE_STUDY)
+49. **Delhivery Logistics Feature Engineering** — [Live App](https://pritampalit-official-delhivery-feature-engineering-app-rukrlv.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/Delhivery-Feature-Engineering)
+50. **LoanTap Credit Risk &amp; Cutoff Optimizer** — [Live App](https://pritampalit-official-loantap-logistic-regression-app-kmllbd.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/LoanTap-Logistic-Regression)
+51. **Aerofit Treadmill Customer Profiler** — [Live App](https://pritampalit-official-business-case-study-aerofit-app-fjqs1q.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/BUSINESS_CASE_STUDY_AEROFIT)
+52. **Netflix Catalog &amp; Content EDA Analyzer** — [Live App](https://pritampalit-official-business-case-study-netflix-app-54uviy.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/BUSINESS_CASE_STUDY_NETFLIX)
+53. **Walmart CLT Spend &amp; Confidence Analyzer** — [Live App](https://pritampalit-official-business-case-study-walmart-app-xyxnzo.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/BUSINESS_CASE_STUDY_WALMART)
+54. **Yulu Bike-Sharing Hypothesis Workbench** — [Live App](https://pritampalit-official-yulu-bike-sharing-business-case-app-agxwhg.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/Yulu-Bike_Sharing_BUSINESS_CASE_STUDY)
+55. **FlipItNews Multi-Class NLP Classifier** — [Live App](https://pritampalit-official-flipitnews-nlp-classification-app-jydqcw.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/FlipItNews-NLP-Classification)
+56. **OLA Driver Attrition Ensemble Cockpit** — [Live App](https://pritampalit-official-ola-ensemble-learning-app-6druho.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/OLA-Ensemble-Learning)
+57. **Jamboree Graduate Admission OLS Predictor** — [Live App](https://pritampalit-official-jamboree-linear-regression-app-tmer9u.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/Jamboree-Linear-Regression)
+58. **Scaler Learner CTC &amp; Clustering Explorer** — [Live App](https://pritampalit-official-scaler-clustering-app-eiinvf.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/Scaler-Clustering)
+59. **Financial Document Analyzer (PDF Parser)** — [Live App](https://pritampalit-official-financial-document-analyzer-deb-app-m3u3wg.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/Financial-Document-Analyzer-Debug)
+60. **AdEase Wikipedia Time-Series Forecaster** — [Live App](https://pritampalit-official-adease-timeseries-forecasting-app-3kuzk1.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/AdEase-TimeSeries-Forecasting)
+61. **MovieLens 1M Collaborative Recommender** — [Live App](https://pritampalit-official-movie-recommender-system-app-451hpb.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/Movie-Recommender-System)
+62. **Porter Delivery-Time NN vs. RF Benchmark** — [Live App](https://pritampalit-official-porter-nn-regression-app-li6pat.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/Porter-NN-Regression)
+63. **Ninjacart Fresh-Produce CV Classifier** — [Live App](https://pritampalit-official-ninjacart-cv-classification-app-8z568t.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/Ninjacart-CV-Classification)
 
 </details>
 
