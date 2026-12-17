@@ -340,7 +340,7 @@ To ensure high-quality, structured development and adhere to industry standard c
 - **Excel, Supply Chain &amp; Diagnostics:** [`clinical-lab-westgard-qc-pipeline`](https://github.com/PritamPalit-official/clinical-lab-westgard-qc-pipeline) ([Live App](https://pritampalit-official-clinical-lab-westgard-qc-pipeli-app-lxbzlr.streamlit.app/)) · [`retail-price-elasticity-simulator`](https://github.com/PritamPalit-official/retail-price-elasticity-simulator) ([Live App](https://pritampalit-official-retail-price-elasticity-simulat-app-r3pcl9.streamlit.app/)) · [`b2b-pipeline-velocity-revops-engine`](https://github.com/PritamPalit-official/b2b-pipeline-velocity-revops-engine) ([Live App](https://pritampalit-official-b2b-pipeline-velocity-revops-en-app-s5glf7.streamlit.app/)) · [`fda-adverse-recall-warehouse`](https://github.com/PritamPalit-official/fda-adverse-recall-warehouse) ([Live App](https://pritampalit-official-fda-adverse-recall-warehouse-app-hhi2km.streamlit.app/))
 
 <details>
-<summary><b>🚀 All 63 Live Streamlit Cloud Apps (100% of Project Repositories Live)</b></summary>
+<summary><b>🚀 All 64 Live Streamlit Cloud Apps (100% of Project Repositories Live)</b></summary>
 
 #### Production Top 5 Flagships (`5`)
 1. **GA4 Nested Clickstream &amp; Funnel Warehouse** — [Live App](https://ga4-dbt-clickstream-warehouse-o7gerpcu53kspldqwbgble.streamlit.app/) · [Tableau Public](https://public.tableau.com/app/profile/pritam.palit/viz/ga4_clickstream_cockpit/GA4ClickstreamFunnelWarehouse) · [Repo](https://github.com/PritamPalit-official/ga4-dbt-clickstream-warehouse)
@@ -398,7 +398,7 @@ To ensure high-quality, structured development and adhere to industry standard c
 43. **Predictive Maintenance &amp; Reliability Engine** — [Live App](https://pritampalit-official-predictive-maintenance-reliabil-app-lturic.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/predictive-maintenance-reliability-engine)
 44. **Contact-Center WFM Capacity &amp; Shrinkage Planner** — [Live App](https://pritampalit-official-wfm-capacity-shrinkage-planner-app-rrvanq.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/wfm-capacity-shrinkage-planner)
 
-#### Core SQL / DQ Engines &amp; Analytics Case Studies (`19`)
+#### Excel Power Query, Core SQL / DQ Engines &amp; Analytics Case Studies (`20`)
 45. **Fresh-Produce Mandi Price-Risk Monitor** — [Live App](https://pritampalit-official-mandi-price-monitor-app-iy0fbn.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/Mandi-Price-Monitor)
 46. **27-Rule SQL Data-Quality Audit Engine** — [Live App](https://pritampalit-official-mandi-data-quality-app-ffdsmq.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/mandi-data-quality)
 47. **Insurer Financial Monitor &amp; Reconciliation** — [Live App](https://pritampalit-official-insurer-monitor-app-cjitzp.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/Insurer-Monitor)
@@ -418,6 +418,7 @@ To ensure high-quality, structured development and adhere to industry standard c
 61. **MovieLens 1M Collaborative Recommender** — [Live App](https://pritampalit-official-movie-recommender-system-app-451hpb.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/Movie-Recommender-System)
 62. **Porter Delivery-Time NN vs. RF Benchmark** — [Live App](https://pritampalit-official-porter-nn-regression-app-li6pat.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/Porter-NN-Regression)
 63. **Ninjacart Fresh-Produce CV Classifier** — [Live App](https://pritampalit-official-ninjacart-cv-classification-app-8z568t.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/Ninjacart-CV-Classification)
+64. **PowerQuery Control-Total MIS Reconciliation Pack** — [Live App](https://pritampalit-powerquery-control-total-mis-pack.streamlit.app/) · [Repo](https://github.com/PritamPalit-official/powerquery-control-total-mis-pack)
 
 </details>
 
