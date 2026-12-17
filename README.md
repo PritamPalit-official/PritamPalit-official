@@ -184,11 +184,11 @@ To ensure high-quality, structured development and adhere to industry standard c
 
 ## ⚡ Recent Activity
 <!--START_SECTION:activity-->
+- 📝 Pushed *"feat: launch 3D Analytics Command Observatory with 64-app exp..."* to [**PritamPalit-official.github.io**](https://github.com/PritamPalit-official/PritamPalit-official.github.io) · [Live App](https://pritampalit-official.github.io/) (`main` · 2026-12-17)
 - 📝 Pushed *"docs: add live Streamlit link and improve KPI card grid respo..."* to [**powerquery-control-total-mis-pack**](https://github.com/PritamPalit-official/powerquery-control-total-mis-pack) · [Live App](https://pritampalit-powerquery-control-total-mis-pack.streamlit.app/) (`main` · 2026-12-17)
 - 📝 Pushed *"docs: add verified live Streamlit Cloud URL"* to [**Ninjacart-CV-Classification**](https://github.com/PritamPalit-official/Ninjacart-CV-Classification) · [Live App](https://pritampalit-official-ninjacart-cv-classification-app-8z568t.streamlit.app/) (`main` · 2026-12-16)
 - 📝 Pushed *"docs: add verified live Streamlit Cloud URL"* to [**Porter-NN-Regression**](https://github.com/PritamPalit-official/Porter-NN-Regression) · [Live App](https://pritampalit-official-porter-nn-regression-app-li6pat.streamlit.app/) (`main` · 2026-12-16)
 - 📝 Pushed *"docs: add verified live Streamlit Cloud URL"* to [**Movie-Recommender-System**](https://github.com/PritamPalit-official/Movie-Recommender-System) · [Live App](https://pritampalit-official-movie-recommender-system-app-451hpb.streamlit.app/) (`main` · 2026-12-16)
-- 📝 Pushed *"docs: add verified live Streamlit Cloud URL"* to [**AdEase-TimeSeries-Forecasting**](https://github.com/PritamPalit-official/AdEase-TimeSeries-Forecasting) · [Live App](https://pritampalit-official-adease-timeseries-forecasting-app-3kuzk1.streamlit.app/) (`main` · 2026-12-16)
 <!--END_SECTION:activity-->
 
 <br>
