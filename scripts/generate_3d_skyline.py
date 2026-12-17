@@ -57,11 +57,11 @@ def build_svg(user_data: dict) -> str:
     peak_date = str(peak_day["date"])
     active_days = sum(1 for d in all_days if d["contributionCount"] > 0)
 
-    # Isometric 2:1-wide camera geometry for 800x405 canvas
-    width, height = 800, 405
+    # Isometric 2:1-wide camera geometry for 800x418 canvas
+    width, height = 800, 418
     half_w, half_h = 11.8, 3.85
     tile_w, tile_h = 9.7, 3.15
-    origin_x, origin_y = 132.0, 124.0
+    origin_x, origin_y = 132.0, 138.0
 
     # Painter's order: ascending (col + row), then col ascending
     cells: list[tuple[int, int, str, int]] = []
@@ -216,8 +216,8 @@ def build_svg(user_data: dict) -> str:
   <!-- Blueprint Corner Brackets -->
   <path d="M 14 26 L 14 14 L 26 14" fill="none" stroke="#00f5d4" stroke-width="1.6" stroke-opacity="0.7"/>
   <path d="M 774 14 L 786 14 L 786 26" fill="none" stroke="#c084fc" stroke-width="1.6" stroke-opacity="0.7"/>
-  <path d="M 14 379 L 14 391 L 26 391" fill="none" stroke="#2ee59d" stroke-width="1.6" stroke-opacity="0.7"/>
-  <path d="M 774 391 L 786 391 L 786 379" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-opacity="0.7"/>
+  <path d="M 14 392 L 14 404 L 26 404" fill="none" stroke="#2ee59d" stroke-width="1.6" stroke-opacity="0.7"/>
+  <path d="M 774 404 L 786 404 L 786 392" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-opacity="0.7"/>
 
   <!-- Top Telemetry HUD Header -->
   <circle cx="34" cy="36" r="4" fill="#2ee59d" class="live-dot"/>
@@ -261,7 +261,7 @@ def build_svg(user_data: dict) -> str:
   {"".join(beacon_elements)}
 
   <!-- Bottom Intensity Spectrum & Legend -->
-  <g transform="translate(28, 363)">
+  <g transform="translate(28, 376)">
     <rect x="0" y="0" width="744" height="24" rx="6" fill="#0b111c" fill-opacity="0.92" stroke="#1e293b"/>
     <text x="12" y="15.5" class="mono" font-size="9" font-weight="700" fill="#94a3b8">INTENSITY:</text>
 

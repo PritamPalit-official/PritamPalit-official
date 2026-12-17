@@ -206,7 +206,7 @@ To ensure high-quality, structured development and adhere to industry standard c
 
 ## 🌐 3D Isometric Contribution Skyline &amp; Telemetry
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/contribution_3d_skyline.svg" width="800" alt="3D Isometric Contribution Skyline &amp; Live Telemetry" />
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/contribution_3d_skyline.svg?v=3" width="800" alt="3D Isometric Contribution Skyline &amp; Live Telemetry" />
 </div>
 
 <br>
