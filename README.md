@@ -204,9 +204,9 @@ To ensure high-quality, structured development and adhere to industry standard c
 
 <br>
 
-## 🎨 GitHub Contribution Grid (Snake Game)
+## 🌐 3D Isometric Contribution Skyline &amp; Telemetry
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/contribution_3d_skyline.svg" width="800" alt="3D Isometric Contribution Skyline &amp; Live Telemetry" />
 </div>
 
 <br>
