@@ -199,7 +199,13 @@ To ensure high-quality, structured development and adhere to industry standard c
 
 <br>
 
-## 🚀 Top 5 Flagship Projects (Level 10 Production CI · Live Portals · Verified Metrics)
+## 📌 Top 6 Pinned Production Flagships (Level 10 CI · Live Portals · Verified Impact)
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/pinned_top6_matrix.svg" width="800" alt="Pinned Top-6 Production Flagships Matrix" />
+</div>
+
+<br>
 
 <table width="100%">
   <thead>
@@ -275,6 +281,19 @@ To ensure high-quality, structured development and adhere to industry standard c
         <code>DuckDB SQL</code> · <code>OpenPyXL</code> · <code>FastAPI</code> · <code>Pydantic v2</code> · <code>Docker</code>
       </td>
       <td>Automated 3-way ERP–Gateway–Bank close across <b>15,600</b> orders (<b>46,776</b> contract-validated lines at <b>214.6k orders/s</b>) with an exact <code>0.0</code>-residual PVM margin waterfall, append-only DuckDB exception audit trail (<code>OPEN→CLEARED</code>), MoM discount PSI alerting, CSV/XLSX close portal, 4-sheet Excel MIS pack, and FastAPI audit endpoints. Flagged <b>112</b> breaks (<b>INR 1.26L</b>) and <b>-INR 19.35L</b> margin drop (<b>14</b> pytest / <b>94.73%</b> coverage).</td>
+    </tr>
+    <tr>
+      <td>
+        <b><a href="https://github.com/PritamPalit-official/powerquery-control-total-mis-pack">6. PowerQuery Control-Total MIS Pack</a></b><br>
+        <a href="https://pritampalit-powerquery-control-total-mis-pack.streamlit.app/">Live App</a> ·
+        <a href="https://public.tableau.com/app/profile/pritam.palit/vizzes">Tableau Profile</a> ·
+        <a href="https://github.com/PritamPalit-official/powerquery-control-total-mis-pack/tree/main/pq">Power Query (M)</a> ·
+        <a href="https://github.com/PritamPalit-official/powerquery-control-total-mis-pack/blob/main/output/PowerQuery_Control_Total_MIS_Pack.xlsx">Excel Pack</a>
+      </td>
+      <td>
+        <code>Power Query (M)</code> · <code>Excel MIS</code> · <code>OpenPyXL</code> · <code>Tableau Hyper</code> · <code>Streamlit</code> · <code>Pytest</code>
+      </td>
+      <td>Ingests <b>18</b> heterogeneous regional drops across <b>3</b> incompatible schemas (<code>UK_*.csv</code>, SAP <code>EU_*.xlsx</code>, <code>ROW_*.xlsx</code> in GBP '000) enforcing Rules <b>R1–R6</b> before reconciliation. Ships <b>5</b> production Power Query <code>M</code> modules, an 8-tab formula Excel pack (<code>SUMIFS</code>, <code>INDEX/MATCH</code>, DataValidation, native charts), defect audit sandbox (<code>PASS/FAIL/MISSING</code> + unlisted guard), Tableau <code>.twbx</code> Hyper extract, and live Streamlit simulator (<b>4</b> pytest / Ruff CI).</td>
     </tr>
   </tbody>
 </table>
