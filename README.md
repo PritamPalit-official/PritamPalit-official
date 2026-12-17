@@ -52,67 +52,25 @@
 
 ---
 
-## 🛠️ Technical Skills & Tool Stack
+## 🛠️ Technical Skills &amp; Production Stack Architecture
 
-### 💻 Languages & Querying
-<div align="left">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45" height="45" style="margin-right: 15px;" />
-  </a>
-  <a href="https://www.mysql.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="45" height="45" style="margin-right: 15px;" />
-  </a>
-  <a href="https://learn.microsoft.com/en-us/office/dev/add-ins/excel/excel-add-ins-core-concepts" target="_blank" rel="noreferrer">
-    <img src="https://img.icons8.com/color/48/000000/microsoft-excel-2019.png" alt="Excel" width="45" height="45" style="margin-right: 15px;" />
-  </a>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/tech_stack_matrix.svg" width="800" alt="Production Technical Stack &amp; Verified Proof Matrix" />
 </div>
 
-### 📊 Data Science & Machine Learning
-<div align="left">
-  <a href="https://pandas.pydata.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="45" height="45" style="margin-right: 15px;" />
-  </a>
-  <a href="https://numpy.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="45" height="45" style="margin-right: 15px;" />
-  </a>
-  <a href="https://scikit-learn.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-Learn" width="45" height="45" style="margin-right: 15px;" />
-  </a>
-  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="45" height="45" style="margin-right: 15px;" />
-  </a>
-</div>
+<br>
 
-### 📈 Business Intelligence & Visualization
-<div align="left">
-  <a href="https://powerbi.microsoft.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/powerbi.svg" alt="Power BI" width="45" height="45" style="margin-right: 15px;" />
-  </a>
-  <a href="https://www.tableau.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/tableau.svg" alt="Tableau" width="45" height="45" style="margin-right: 15px;" />
-  </a>
-  <a href="https://streamlit.io" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/streamlit.svg" alt="Streamlit" width="45" height="45" style="margin-right: 15px;" />
-  </a>
-</div>
-
-### 🛠️ Developer Tools & Cloud
-<div align="left">
-  <a href="https://git-scm.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="45" height="45" style="margin-right: 15px;" />
-  </a>
-  <a href="https://github.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="45" height="45" style="margin-right: 15px; filter: invert(1);" />
-  </a>
-  <a href="https://code.visualstudio.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="45" height="45" style="margin-right: 15px;" />
-  </a>
-  <a href="https://jupyter.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="Jupyter" width="45" height="45" style="margin-right: 15px;" />
-  </a>
-  <a href="https://cloud.google.com/bigquery" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/google_bigquery/google_bigquery-icon.svg" alt="Google BigQuery" width="45" height="45" style="margin-right: 15px;" />
-  </a>
+<div align="center">
+  <a href="https://github.com/PritamPalit-official/ga4-dbt-clickstream-warehouse"><img src="https://img.shields.io/badge/Google_BigQuery-dbt--core-4285F4?style=flat-square&amp;logo=googlebigquery&amp;logoColor=white&amp;labelColor=161B22" alt="BigQuery &amp; dbt" /></a>
+  <a href="https://github.com/PritamPalit-official/automated-mis-reconciliation-engine"><img src="https://img.shields.io/badge/DuckDB_SQL-Star_Schema-FFF000?style=flat-square&amp;logo=duckdb&amp;logoColor=FFF000&amp;labelColor=161B22" alt="DuckDB" /></a>
+  <a href="https://github.com/PritamPalit-official/banking-nim-alm-rls-cockpit"><img src="https://img.shields.io/badge/Power_BI-PL--300_DAX_%26_RLS-F2C811?style=flat-square&amp;logo=powerbi&amp;logoColor=F2C811&amp;labelColor=161B22" alt="Power BI PL-300" /></a>
+  <a href="https://public.tableau.com/app/profile/pritam.palit/vizzes"><img src="https://img.shields.io/badge/Tableau_Public-LODs_%26_Hyper-E97627?style=flat-square&amp;logo=tableau&amp;logoColor=E97627&amp;labelColor=161B22" alt="Tableau Public" /></a>
+  <a href="https://github.com/PritamPalit-official/powerquery-control-total-mis-pack"><img src="https://img.shields.io/badge/Excel_MIS-Power_Query_M-217346?style=flat-square&amp;logo=microsoftexcel&amp;logoColor=white&amp;labelColor=161B22" alt="Excel Power Query M" /></a>
+  <br>
+  <a href="https://github.com/PritamPalit-official/ab-uplift-toolkit"><img src="https://img.shields.io/badge/Python-Pandas_SciPy_Sklearn-3776AB?style=flat-square&amp;logo=python&amp;logoColor=FFD43B&amp;labelColor=161B22" alt="Python Analytics" /></a>
+  <a href="https://share.streamlit.io/"><img src="https://img.shields.io/badge/Streamlit_Cloud-64%2F64_Live_Apps-FF4B4B?style=flat-square&amp;logo=streamlit&amp;logoColor=FF4B4B&amp;labelColor=161B22" alt="Streamlit 64/64 Live" /></a>
+  <a href="https://github.com/PritamPalit-official/synthea-care-gap-clinical-cockpit"><img src="https://img.shields.io/badge/FastAPI_%26_Pydantic_v2-REST_Contracts-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=009688&amp;labelColor=161B22" alt="FastAPI" /></a>
+  <a href="https://github.com/PritamPalit-official/ab-uplift-toolkit"><img src="https://img.shields.io/badge/Pytest_%26_Docker-CI_Verified-0A9EDC?style=flat-square&amp;logo=pytest&amp;logoColor=white&amp;labelColor=161B22" alt="Pytest &amp; Docker CI" /></a>
 </div>
 
 <br>

@@ -1,0 +1,177 @@
+<svg viewBox="0 0 800 368" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .pillar { cursor: pointer; transition: transform 0.25s ease; }
+    .pillar-bg { transition: stroke 0.25s ease, fill 0.25s ease; }
+    .p-green:hover .pillar-bg { stroke: #2ECC71; }
+    .p-amber:hover .pillar-bg { stroke: #F39C12; }
+    .p-purple:hover .pillar-bg { stroke: #BC8CFF; }
+    .p-cyan:hover .pillar-bg { stroke: #00D4FF; }
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 700;
+      font-size: 13.5px;
+      fill: #f0f6fc;
+    }
+    .tag {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-weight: 700;
+      font-size: 9.5px;
+      letter-spacing: 0.6px;
+    }
+    .sub {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 500;
+      font-size: 10.5px;
+      fill: #8b949e;
+    }
+    .pill-bg { fill: #161b22; stroke: #30363d; stroke-width: 1; }
+    .pill-txt {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-weight: 600;
+      font-size: 10.5px;
+      fill: #e6edf3;
+    }
+    .proof-bg { fill: #111822; stroke: #21262d; stroke-width: 1; }
+    .proof-txt {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 600;
+      font-size: 9.6px;
+      fill: #c9d1d9;
+    }
+  </style>
+
+  <!-- Outer subtle container -->
+  <rect x="0" y="0" width="800" height="368" rx="14" fill="#090d13" stroke="#21262d" stroke-width="1" />
+
+  <!-- PILLAR 1: SQL, Cloud Warehousing & Data Modeling -->
+  <g class="pillar p-green" transform="translate(16, 14)">
+    <rect class="pillar-bg" x="0" y="0" width="376" height="162" rx="11" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+    <rect x="16" y="1" width="344" height="3" rx="1.5" fill="#2ECC71" />
+    <text x="16" y="27" class="title">SQL, Cloud Warehousing &amp; Modeling</text>
+    <text x="360" y="26" text-anchor="end" class="tag" fill="#2ECC71">WAREHOUSE</text>
+    <text x="16" y="44" class="sub">Partitioned marts, incremental dbt tests &amp; out-of-core engines</text>
+
+    <!-- Row 1 Pills -->
+    <rect class="pill-bg" x="16" y="56" width="112" height="24" rx="6" />
+    <text x="72" y="72" text-anchor="middle" class="pill-txt">Google BigQuery</text>
+    <rect class="pill-bg" x="136" y="56" width="82" height="24" rx="6" />
+    <text x="177" y="72" text-anchor="middle" class="pill-txt">DuckDB SQL</text>
+    <rect class="pill-bg" x="226" y="56" width="70" height="24" rx="6" />
+    <text x="261" y="72" text-anchor="middle" class="pill-txt">dbt-core</text>
+    <rect class="pill-bg" x="304" y="56" width="56" height="24" rx="6" />
+    <text x="332" y="72" text-anchor="middle" class="pill-txt">Polars</text>
+
+    <!-- Row 2 Pills -->
+    <rect class="pill-bg" x="16" y="88" width="88" height="24" rx="6" />
+    <text x="60" y="104" text-anchor="middle" class="pill-txt">PostgreSQL</text>
+    <rect class="pill-bg" x="112" y="88" width="60" height="24" rx="6" />
+    <text x="142" y="104" text-anchor="middle" class="pill-txt">MySQL</text>
+    <rect class="pill-bg" x="180" y="88" width="90" height="24" rx="6" />
+    <text x="225" y="104" text-anchor="middle" class="pill-txt">Star Schema</text>
+    <rect class="pill-bg" x="278" y="88" width="82" height="24" rx="6" />
+    <text x="319" y="104" text-anchor="middle" class="pill-txt">SCD-2 / CTE</text>
+
+    <!-- Proof Bar -->
+    <rect class="proof-bg" x="16" y="123" width="344" height="26" rx="6" />
+    <circle cx="28" cy="136" r="3.5" fill="#2ECC71" />
+    <text x="38" y="139.5" class="proof-txt">92.4% BigQuery byte pruning · 16/16 dbt tests · 302.9k rows/s</text>
+  </g>
+
+  <!-- PILLAR 2: BI, Enterprise Excel & Governance -->
+  <g class="pillar p-amber" transform="translate(408, 14)">
+    <rect class="pillar-bg" x="0" y="0" width="376" height="162" rx="11" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+    <rect x="16" y="1" width="344" height="3" rx="1.5" fill="#F39C12" />
+    <text x="16" y="27" class="title">BI, Enterprise Excel &amp; Governance</text>
+    <text x="360" y="26" text-anchor="end" class="tag" fill="#F39C12">PL-300 BI</text>
+    <text x="16" y="44" class="sub">DAX calc groups, RLS security, LOD cockpits &amp; control-total MIS</text>
+
+    <!-- Row 1 Pills -->
+    <rect class="pill-bg" x="16" y="56" width="124" height="24" rx="6" />
+    <text x="78" y="72" text-anchor="middle" class="pill-txt">Power BI (PL-300)</text>
+    <rect class="pill-bg" x="148" y="56" width="108" height="24" rx="6" />
+    <text x="202" y="72" text-anchor="middle" class="pill-txt">Tableau Public</text>
+    <rect class="pill-bg" x="264" y="56" width="96" height="24" rx="6" />
+    <text x="312" y="72" text-anchor="middle" class="pill-txt">Power Query M</text>
+
+    <!-- Row 2 Pills -->
+    <rect class="pill-bg" x="16" y="88" width="98" height="24" rx="6" />
+    <text x="65" y="104" text-anchor="middle" class="pill-txt">DAX &amp; TOM/RLS</text>
+    <rect class="pill-bg" x="122" y="88" width="92" height="24" rx="6" />
+    <text x="168" y="104" text-anchor="middle" class="pill-txt">FIXED/INC LOD</text>
+    <rect class="pill-bg" x="222" y="88" width="138" height="24" rx="6" />
+    <text x="291" y="104" text-anchor="middle" class="pill-txt">Excel / OpenPyXL MIS</text>
+
+    <!-- Proof Bar -->
+    <rect class="proof-bg" x="16" y="123" width="344" height="26" rx="6" />
+    <circle cx="28" cy="136" r="3.5" fill="#F39C12" />
+    <text x="38" y="139.5" class="proof-txt">DAX Calc Groups &amp; RLS · 11+ Tableau vizzes · 18-file MIS Gate</text>
+  </g>
+
+  <!-- PILLAR 3: Experimentation, Causal Inference & Risk Science -->
+  <g class="pillar p-purple" transform="translate(16, 190)">
+    <rect class="pillar-bg" x="0" y="0" width="376" height="162" rx="11" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+    <rect x="16" y="1" width="344" height="3" rx="1.5" fill="#BC8CFF" />
+    <text x="16" y="27" class="title">Experimentation, Causal &amp; Risk Science</text>
+    <text x="360" y="26" text-anchor="end" class="tag" fill="#BC8CFF">ANALYTICS</text>
+    <text x="16" y="44" class="sub">Sequential A/B inference, uplift modeling &amp; BFSI credit/fraud risk</text>
+
+    <!-- Row 1 Pills -->
+    <rect class="pill-bg" x="16" y="56" width="60" height="24" rx="6" />
+    <text x="46" y="72" text-anchor="middle" class="pill-txt">Python</text>
+    <rect class="pill-bg" x="84" y="56" width="110" height="24" rx="6" />
+    <text x="139" y="72" text-anchor="middle" class="pill-txt">Pandas / NumPy</text>
+    <rect class="pill-bg" x="202" y="56" width="64" height="24" rx="6" />
+    <text x="234" y="72" text-anchor="middle" class="pill-txt">SciPy</text>
+    <rect class="pill-bg" x="274" y="56" width="86" height="24" rx="6" />
+    <text x="317" y="72" text-anchor="middle" class="pill-txt">Statsmodels</text>
+
+    <!-- Row 2 Pills -->
+    <rect class="pill-bg" x="16" y="88" width="90" height="24" rx="6" />
+    <text x="61" y="104" text-anchor="middle" class="pill-txt">CUPED / mSPRT</text>
+    <rect class="pill-bg" x="114" y="88" width="88" height="24" rx="6" />
+    <text x="158" y="104" text-anchor="middle" class="pill-txt">AIPW / DiD</text>
+    <rect class="pill-bg" x="210" y="88" width="76" height="24" rx="6" />
+    <text x="248" y="104" text-anchor="middle" class="pill-txt">WoE / IV / KS</text>
+    <rect class="pill-bg" x="294" y="88" width="66" height="24" rx="6" />
+    <text x="327" y="104" text-anchor="middle" class="pill-txt">Sklearn</text>
+
+    <!-- Proof Bar -->
+    <rect class="proof-bg" x="16" y="123" width="344" height="26" rx="6" />
+    <circle cx="28" cy="136" r="3.5" fill="#BC8CFF" />
+    <text x="38" y="139.5" class="proof-txt">48.8% CUPED variance cut · 187.77 Qini AUC · 61.0% KS score</text>
+  </g>
+
+  <!-- PILLAR 4: Production Apps, APIs & Engineering QA -->
+  <g class="pillar p-cyan" transform="translate(408, 190)">
+    <rect class="pillar-bg" x="0" y="0" width="376" height="162" rx="11" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+    <rect x="16" y="1" width="344" height="3" rx="1.5" fill="#00D4FF" />
+    <text x="16" y="27" class="title">Full-Stack Apps, APIs &amp; CI Quality</text>
+    <text x="360" y="26" text-anchor="end" class="tag" fill="#00D4FF">DELIVERY</text>
+    <text x="16" y="44" class="sub">Interactive decision apps, Pydantic contracts, APIs &amp; test gates</text>
+
+    <!-- Row 1 Pills -->
+    <rect class="pill-bg" x="16" y="56" width="114" height="24" rx="6" />
+    <text x="73" y="72" text-anchor="middle" class="pill-txt">Streamlit Cloud</text>
+    <rect class="pill-bg" x="138" y="56" width="66" height="24" rx="6" />
+    <text x="171" y="72" text-anchor="middle" class="pill-txt">FastAPI</text>
+    <rect class="pill-bg" x="212" y="56" width="62" height="24" rx="6" />
+    <text x="243" y="72" text-anchor="middle" class="pill-txt">Plotly</text>
+    <rect class="pill-bg" x="282" y="56" width="78" height="24" rx="6" />
+    <text x="321" y="72" text-anchor="middle" class="pill-txt">Hyper API</text>
+
+    <!-- Row 2 Pills -->
+    <rect class="pill-bg" x="16" y="88" width="90" height="24" rx="6" />
+    <text x="61" y="104" text-anchor="middle" class="pill-txt">Pydantic v2</text>
+    <rect class="pill-bg" x="114" y="88" width="96" height="24" rx="6" />
+    <text x="162" y="104" text-anchor="middle" class="pill-txt">Pytest / Ruff</text>
+    <rect class="pill-bg" x="218" y="88" width="64" height="24" rx="6" />
+    <text x="250" y="104" text-anchor="middle" class="pill-txt">Docker</text>
+    <rect class="pill-bg" x="290" y="88" width="70" height="24" rx="6" />
+    <text x="325" y="104" text-anchor="middle" class="pill-txt">GitHub CI</text>
+
+    <!-- Proof Bar -->
+    <rect class="proof-bg" x="16" y="123" width="344" height="26" rx="6" />
+    <circle cx="28" cy="136" r="3.5" fill="#00D4FF" />
+    <text x="38" y="139.5" class="proof-txt">64/64 live Streamlit apps · 90–95%+ Pytest coverage · Docker CI</text>
+  </g>
+</svg>
