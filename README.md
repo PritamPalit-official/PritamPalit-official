@@ -75,10 +75,10 @@
 
 <br>
 
-## 📊 Skills Connection Map (Interactive Chart)
+## ⚡ End-to-End Analytics &amp; Decision Architecture (Animated Dataflow)
 <div align="center">
-  <!-- Interactive Network Graph Chart SVG -->
-  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/skills-chart.svg" width="800" alt="Skills Connection Graph" />
+  <!-- Animated 4-Stage Production Analytics Architecture SVG -->
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/architecture_topology.svg" width="800" alt="End-to-End Analytics &amp; Decision Architecture" />
 </div>
 
 <br>

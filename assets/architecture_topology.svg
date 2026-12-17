@@ -1,0 +1,78 @@
+<svg viewBox="0 0 800 398" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05080f"/>
+      <stop offset="50%" stop-color="#09101c"/>
+      <stop offset="100%" stop-color="#060911"/>
+    </linearGradient>
+    <linearGradient id="topRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2ee59d"/>
+      <stop offset="35%" stop-color="#00f5d4"/>
+      <stop offset="70%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="loopGrad" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#2ee59d"/>
+    </linearGradient>
+    <pattern id="gridDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#1e293b" opacity="0.65"/>
+    </pattern>
+    <linearGradient id="grad_g1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#2ee59d"/><stop offset="100%" stop-color="#00f5d4"/></linearGradient><linearGradient id="grad_g2" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#00f5d4"/><stop offset="100%" stop-color="#c084fc"/></linearGradient><linearGradient id="grad_g3" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#c084fc"/><stop offset="100%" stop-color="#f59e0b"/></linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .stage-num { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 9px; font-weight: 800; letter-spacing: 0.7px; }
+    .stage-title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 9.5px; font-weight: 800; fill: #e2e8f0; letter-spacing: 0.4px; }
+    .node-title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #f8fafc; }
+    .node-sub { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 8.8px; font-weight: 500; fill: #94a3b8; }
+    .footer-txt { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 9.2px; font-weight: 700; }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .live-dot { animation: blink 1.8s ease-in-out infinite; }
+  </style>
+
+  <!-- Canvas Background & Blueprint Matrix Dots -->
+  <rect x="0" y="0" width="800" height="398" rx="14" fill="url(#bgMain)" stroke="#1f2937" stroke-width="1.2"/>
+  <rect x="8" y="8" width="784" height="382" rx="10" fill="url(#gridDots)"/>
+
+  <!-- HUD Header -->
+  <circle cx="30" cy="31" r="4" fill="#2ee59d" class="live-dot"/>
+  <text x="42" y="35" class="sans" font-size="14" font-weight="800" fill="#f8fafc" letter-spacing="0.4">ANALYTICS &amp; DECISION ARCHITECTURE</text>
+  <text x="42" y="50" class="mono" font-size="9.5" font-weight="600" fill="#94a3b8">END-TO-END PRODUCTION DATAFLOW · INGESTION TO EXECUTIVE IMPACT</text>
+
+  <rect x="596" y="18" width="184" height="28" rx="7" fill="#0d1420" stroke="#2ee59d" stroke-opacity="0.55"/>
+  <circle cx="611" cy="32" r="3" fill="#2ee59d" class="live-dot"/>
+  <text x="622" y="35.5" class="mono" font-size="9.5" font-weight="700" fill="#e2e8f0">64 REPOS · 100% LIVE</text>
+
+  <rect x="20" y="58" width="760" height="1.6" rx="0.8" fill="url(#topRule)" opacity="0.65"/>
+
+  <!-- Animated Conduit Connections -->
+  <path id="p_g1_0" d="M 184,130 C 201.0,122 201.0,138 218,130" fill="none" stroke="url(#grad_g1)" stroke-width="1.6" stroke-opacity="0.55"/><circle r="2.7" fill="#ffffff"><animateMotion dur="1.8s" begin="0.0s" repeatCount="indefinite"><mpath href="#p_g1_0"/></animateMotion></circle><circle r="5" fill="#00f5d4" opacity="0.35"><animateMotion dur="1.8s" begin="0.0s" repeatCount="indefinite"><mpath href="#p_g1_0"/></animateMotion></circle><path id="p_g1_1" d="M 184,188 C 201.0,188 201.0,188 218,188" fill="none" stroke="url(#grad_g1)" stroke-width="1.6" stroke-opacity="0.55"/><circle r="2.7" fill="#ffffff"><animateMotion dur="2.25s" begin="0.4s" repeatCount="indefinite"><mpath href="#p_g1_1"/></animateMotion></circle><circle r="5" fill="#00f5d4" opacity="0.35"><animateMotion dur="2.25s" begin="0.4s" repeatCount="indefinite"><mpath href="#p_g1_1"/></animateMotion></circle><path id="p_g1_2" d="M 184,246 C 201.0,254 201.0,238 218,246" fill="none" stroke="url(#grad_g1)" stroke-width="1.6" stroke-opacity="0.55"/><circle r="2.7" fill="#ffffff"><animateMotion dur="2.7s" begin="0.8s" repeatCount="indefinite"><mpath href="#p_g1_2"/></animateMotion></circle><circle r="5" fill="#00f5d4" opacity="0.35"><animateMotion dur="2.7s" begin="0.8s" repeatCount="indefinite"><mpath href="#p_g1_2"/></animateMotion></circle><path id="p_g2_0" d="M 382,130 C 399.0,122 399.0,138 416,130" fill="none" stroke="url(#grad_g2)" stroke-width="1.6" stroke-opacity="0.55"/><circle r="2.7" fill="#ffffff"><animateMotion dur="1.8s" begin="0.25s" repeatCount="indefinite"><mpath href="#p_g2_0"/></animateMotion></circle><circle r="5" fill="#c084fc" opacity="0.35"><animateMotion dur="1.8s" begin="0.25s" repeatCount="indefinite"><mpath href="#p_g2_0"/></animateMotion></circle><path id="p_g2_1" d="M 382,188 C 399.0,188 399.0,188 416,188" fill="none" stroke="url(#grad_g2)" stroke-width="1.6" stroke-opacity="0.55"/><circle r="2.7" fill="#ffffff"><animateMotion dur="2.25s" begin="0.65s" repeatCount="indefinite"><mpath href="#p_g2_1"/></animateMotion></circle><circle r="5" fill="#c084fc" opacity="0.35"><animateMotion dur="2.25s" begin="0.65s" repeatCount="indefinite"><mpath href="#p_g2_1"/></animateMotion></circle><path id="p_g2_2" d="M 382,246 C 399.0,254 399.0,238 416,246" fill="none" stroke="url(#grad_g2)" stroke-width="1.6" stroke-opacity="0.55"/><circle r="2.7" fill="#ffffff"><animateMotion dur="2.7s" begin="1.05s" repeatCount="indefinite"><mpath href="#p_g2_2"/></animateMotion></circle><circle r="5" fill="#c084fc" opacity="0.35"><animateMotion dur="2.7s" begin="1.05s" repeatCount="indefinite"><mpath href="#p_g2_2"/></animateMotion></circle><path id="p_g3_0" d="M 580,130 C 597.0,122 597.0,138 614,130" fill="none" stroke="url(#grad_g3)" stroke-width="1.6" stroke-opacity="0.55"/><circle r="2.7" fill="#ffffff"><animateMotion dur="1.8s" begin="0.5s" repeatCount="indefinite"><mpath href="#p_g3_0"/></animateMotion></circle><circle r="5" fill="#f59e0b" opacity="0.35"><animateMotion dur="1.8s" begin="0.5s" repeatCount="indefinite"><mpath href="#p_g3_0"/></animateMotion></circle><path id="p_g3_1" d="M 580,188 C 597.0,188 597.0,188 614,188" fill="none" stroke="url(#grad_g3)" stroke-width="1.6" stroke-opacity="0.55"/><circle r="2.7" fill="#ffffff"><animateMotion dur="2.25s" begin="0.9s" repeatCount="indefinite"><mpath href="#p_g3_1"/></animateMotion></circle><circle r="5" fill="#f59e0b" opacity="0.35"><animateMotion dur="2.25s" begin="0.9s" repeatCount="indefinite"><mpath href="#p_g3_1"/></animateMotion></circle><path id="p_g3_2" d="M 580,246 C 597.0,254 597.0,238 614,246" fill="none" stroke="url(#grad_g3)" stroke-width="1.6" stroke-opacity="0.55"/><circle r="2.7" fill="#ffffff"><animateMotion dur="2.7s" begin="1.3s" repeatCount="indefinite"><mpath href="#p_g3_2"/></animateMotion></circle><circle r="5" fill="#f59e0b" opacity="0.35"><animateMotion dur="2.7s" begin="1.3s" repeatCount="indefinite"><mpath href="#p_g3_2"/></animateMotion></circle>
+
+  <!-- 4 Production Stages -->
+  <g class="stage"><rect x="20" y="68" width="164" height="250" rx="11" fill="#090e17" stroke="#243044" stroke-width="1.3"/><rect x="32" y="69" width="140" height="2.8" rx="1.4" fill="#2ee59d"/><text x="32" y="86" class="stage-num" fill="#2ee59d">STAGE 01</text><text x="172" y="86" text-anchor="end" class="stage-title">INGESTION &amp; QA</text><line x1="30" y1="95" x2="174" y2="95" stroke="#1e293b" stroke-width="1"/><g class="node"><rect x="30" y="106" width="144" height="48" rx="7" fill="#0d1420" stroke="#243044" stroke-width="1"/><rect x="30" y="114" width="2.8" height="32" rx="1.4" fill="#2ee59d" opacity="0.9"/><text x="40" y="126" class="node-title">GA4 Nested JSONL</text><text x="40" y="142" class="node-sub">90 Shards · Event Params</text></g><g class="node"><rect x="30" y="164" width="144" height="48" rx="7" fill="#0d1420" stroke="#243044" stroke-width="1"/><rect x="30" y="172" width="2.8" height="32" rx="1.4" fill="#2ee59d" opacity="0.9"/><text x="40" y="184" class="node-title">EHR / FDIC / POS</text><text x="40" y="200" class="node-sub">Multi-Layout CSV &amp; XLSX</text></g><g class="node"><rect x="30" y="222" width="144" height="48" rx="7" fill="#0d1420" stroke="#243044" stroke-width="1"/><rect x="30" y="230" width="2.8" height="32" rx="1.4" fill="#2ee59d" opacity="0.9"/><text x="40" y="242" class="node-title">Pydantic &amp; Power M</text><text x="40" y="258" class="node-sub">Rules R1–R6 · Contracts</text></g><rect x="30" y="284" width="144" height="24" rx="6" fill="#0f172a" stroke="#2ee59d" stroke-opacity="0.45"/><text x="102.0" y="299.5" text-anchor="middle" class="footer-txt" fill="#2ee59d">0.00 Residual Integrity</text></g><g class="stage"><rect x="218" y="68" width="164" height="250" rx="11" fill="#090e17" stroke="#243044" stroke-width="1.3"/><rect x="230" y="69" width="140" height="2.8" rx="1.4" fill="#00f5d4"/><text x="230" y="86" class="stage-num" fill="#00f5d4">STAGE 02</text><text x="370" y="86" text-anchor="end" class="stage-title">CLOUD LAKEHOUSE</text><line x1="228" y1="95" x2="372" y2="95" stroke="#1e293b" stroke-width="1"/><g class="node"><rect x="228" y="106" width="144" height="48" rx="7" fill="#0d1420" stroke="#243044" stroke-width="1"/><rect x="228" y="114" width="2.8" height="32" rx="1.4" fill="#00f5d4" opacity="0.9"/><text x="238" y="126" class="node-title">Google BigQuery</text><text x="238" y="142" class="node-sub">_TABLE_SUFFIX · UNNEST</text></g><g class="node"><rect x="228" y="164" width="144" height="48" rx="7" fill="#0d1420" stroke="#243044" stroke-width="1"/><rect x="228" y="172" width="2.8" height="32" rx="1.4" fill="#00f5d4" opacity="0.9"/><text x="238" y="184" class="node-title">dbt-core Marts</text><text x="238" y="200" class="node-sub">16/16 Schema Tests</text></g><g class="node"><rect x="228" y="222" width="144" height="48" rx="7" fill="#0d1420" stroke="#243044" stroke-width="1"/><rect x="228" y="230" width="2.8" height="32" rx="1.4" fill="#00f5d4" opacity="0.9"/><text x="238" y="242" class="node-title">DuckDB / Polars</text><text x="238" y="258" class="node-sub">302.9k rows/s · SCD-2</text></g><rect x="228" y="284" width="144" height="24" rx="6" fill="#0f172a" stroke="#00f5d4" stroke-opacity="0.45"/><text x="300.0" y="299.5" text-anchor="middle" class="footer-txt" fill="#00f5d4">92.4% Byte Pruning</text></g><g class="stage"><rect x="416" y="68" width="164" height="250" rx="11" fill="#090e17" stroke="#243044" stroke-width="1.3"/><rect x="428" y="69" width="140" height="2.8" rx="1.4" fill="#c084fc"/><text x="428" y="86" class="stage-num" fill="#c084fc">STAGE 03</text><text x="568" y="86" text-anchor="end" class="stage-title">CAUSAL &amp; RISK AI</text><line x1="426" y1="95" x2="570" y2="95" stroke="#1e293b" stroke-width="1"/><g class="node"><rect x="426" y="106" width="144" height="48" rx="7" fill="#0d1420" stroke="#243044" stroke-width="1"/><rect x="426" y="114" width="2.8" height="32" rx="1.4" fill="#c084fc" opacity="0.9"/><text x="436" y="126" class="node-title">A/B &amp; Sequential</text><text x="436" y="142" class="node-sub">mSPRT · CUPED · Holm/BH</text></g><g class="node"><rect x="426" y="164" width="144" height="48" rx="7" fill="#0d1420" stroke="#243044" stroke-width="1"/><rect x="426" y="172" width="2.8" height="32" rx="1.4" fill="#c084fc" opacity="0.9"/><text x="436" y="184" class="node-title">Causal &amp; Uplift</text><text x="436" y="200" class="node-sub">AIPW · DiD · Qini 187.8</text></g><g class="node"><rect x="426" y="222" width="144" height="48" rx="7" fill="#0d1420" stroke="#243044" stroke-width="1"/><rect x="426" y="230" width="2.8" height="32" rx="1.4" fill="#c084fc" opacity="0.9"/><text x="436" y="242" class="node-title">Credit &amp; SIU Risk</text><text x="436" y="258" class="node-sub">WoE/IV · KS 61.0% · Benford</text></g><rect x="426" y="284" width="144" height="24" rx="6" fill="#0f172a" stroke="#c084fc" stroke-opacity="0.45"/><text x="498.0" y="299.5" text-anchor="middle" class="footer-txt" fill="#c084fc">-48.8% Variance Cut</text></g><g class="stage"><rect x="614" y="68" width="166" height="250" rx="11" fill="#090e17" stroke="#243044" stroke-width="1.3"/><rect x="626" y="69" width="142" height="2.8" rx="1.4" fill="#f59e0b"/><text x="626" y="86" class="stage-num" fill="#f59e0b">STAGE 04</text><text x="768" y="86" text-anchor="end" class="stage-title">DECISION PORTALS</text><line x1="624" y1="95" x2="770" y2="95" stroke="#1e293b" stroke-width="1"/><g class="node"><rect x="624" y="106" width="146" height="48" rx="7" fill="#0d1420" stroke="#243044" stroke-width="1"/><rect x="624" y="114" width="2.8" height="32" rx="1.4" fill="#f59e0b" opacity="0.9"/><text x="634" y="126" class="node-title">Power BI (PL-300)</text><text x="634" y="142" class="node-sub">DAX Calc Groups · RLS</text></g><g class="node"><rect x="624" y="164" width="146" height="48" rx="7" fill="#0d1420" stroke="#243044" stroke-width="1"/><rect x="624" y="172" width="2.8" height="32" rx="1.4" fill="#f59e0b" opacity="0.9"/><text x="634" y="184" class="node-title">Tableau Public</text><text x="634" y="200" class="node-sub">Nested LODs · Hyper API</text></g><g class="node"><rect x="624" y="222" width="146" height="48" rx="7" fill="#0d1420" stroke="#243044" stroke-width="1"/><rect x="624" y="230" width="2.8" height="32" rx="1.4" fill="#f59e0b" opacity="0.9"/><text x="634" y="242" class="node-title">Streamlit &amp; FastAPI</text><text x="634" y="258" class="node-sub">64 Live Apps · Excel MIS</text></g><rect x="624" y="284" width="146" height="24" rx="6" fill="#0f172a" stroke="#f59e0b" stroke-opacity="0.45"/><text x="697.0" y="299.5" text-anchor="middle" class="footer-txt" fill="#f59e0b">5 Flagships + 59 Apps</text></g>
+
+  <!-- Closed-Loop Governance & Telemetry Feedback Bus -->
+  <path id="auditLoop" d="M 697,318 L 697,354 Q 697,366 685,366 L 114,366 Q 102,366 102,354 L 102,318" fill="none" stroke="url(#loopGrad)" stroke-width="1.8" stroke-dasharray="5 4" stroke-opacity="0.7"/>
+  <polygon points="102,318 98,325 106,325" fill="#2ee59d"/>
+
+  <circle r="3" fill="#f59e0b">
+    <animateMotion dur="5.5s" repeatCount="indefinite">
+      <mpath href="#auditLoop"/>
+    </animateMotion>
+  </circle>
+  <circle r="3" fill="#c084fc">
+    <animateMotion dur="5.5s" begin="2.75s" repeatCount="indefinite">
+      <mpath href="#auditLoop"/>
+    </animateMotion>
+  </circle>
+
+  <rect x="196" y="353" width="408" height="24" rx="12" fill="#090e17" stroke="#334155" stroke-width="1.1"/>
+  <text x="400" y="368.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#cbd5e1">CLOSED-LOOP QA: PSI DRIFT · CONTROL-TOTAL GATE · 90–95%+ PYTEST CI</text>
+</svg>
