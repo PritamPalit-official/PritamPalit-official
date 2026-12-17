@@ -1,119 +1,151 @@
-<svg viewBox="0 0 800 180" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 800 240" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05080f"/>
+      <stop offset="50%" stop-color="#091120"/>
+      <stop offset="100%" stop-color="#060912"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="12%" cy="52%" r="36%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#05080f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="84%" cy="32%" r="38%">
+      <stop offset="0%" stop-color="#9333ea" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#05080f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#5eead4"/>
+    </linearGradient>
+    <linearGradient id="ruleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2ee59d"/>
+      <stop offset="45%" stop-color="#00f5d4"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="shimmerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00f5d4" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="heroClip">
+      <rect x="0" y="0" width="800" height="240" rx="14"/>
+    </clipPath>
+    <pattern id="heroGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#1e293b" opacity="0.6"/>
+    </pattern>
+  </defs>
+
   <style>
-    .background { fill: #080d16; rx: 12px; }
-    .border { stroke: #30363d; stroke-width: 1.5; fill: none; rx: 12px; }
-    .title {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      font-weight: 800;
-      font-size: 34px;
-      fill: #ffffff;
-      letter-spacing: 5px;
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .pill-txt { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 8.8px; font-weight: 700; }
+    @keyframes floatCube {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
     }
-    .subtitle {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      font-weight: 700;
-      font-size: 11px;
-      fill: #8b949e;
-      letter-spacing: 2px;
+    @keyframes pulseBeacon {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
     }
-    .hud-text {
-      font-family: monospace;
-      font-size: 10px;
-      fill: #58a6ff;
+    @keyframes dashFlow {
+      from { stroke-dashoffset: 48; }
+      to { stroke-dashoffset: 0; }
     }
-    .pulse-dot {
-      fill: #238636;
-      animation: pulse 2s infinite;
-    }
-    @keyframes pulse {
-      0% { opacity: 0.3; }
-      50% { opacity: 1; }
-      100% { opacity: 0.3; }
-    }
+    .cube-float { animation: floatCube 4.2s ease-in-out infinite; }
+    .beacon { animation: pulseBeacon 1.8s ease-in-out infinite; }
+    .spark { stroke-dasharray: 8 4; animation: dashFlow 2.6s linear infinite; }
   </style>
 
-  <rect width="800" height="180" class="background" />
-  
-  <!-- Data Emblem (Abstract Analytical Cluster) -->
-  <g transform="translate(60, 90)">
-    <!-- Central Node Grid -->
-    <circle r="42" fill="none" stroke="#1f2937" stroke-width="1" />
-    <circle r="26" fill="none" stroke="#1f2937" stroke-dasharray="3, 3" stroke-width="1" />
-    
-    <!-- Connection lines -->
-    <line x1="-30" y1="10" x2="0" y2="-25" stroke="#58a6ff" stroke-width="1.5" opacity="0.6" />
-    <line x1="0" y1="-25" x2="30" y2="15" stroke="#58a6ff" stroke-width="1.5" opacity="0.6" />
-    <line x1="-30" y1="10" x2="30" y2="15" stroke="#30363d" stroke-width="1" stroke-dasharray="2, 2" />
-    
-    <!-- Nodes -->
-    <circle cx="0" cy="-25" r="5" fill="#00f0ff" />
-    <circle cx="-30" cy="10" r="4.5" fill="#58a6ff" />
-    <circle cx="30" cy="15" r="4.5" fill="#ffbd2e" />
-    
-    <circle cx="0" cy="0" r="1.5" fill="#8b949e" />
-  </g>
-  <text x="60" y="152" class="hud-text" text-anchor="middle">[ ANALYTICS ]</text>
+  <!-- Background & Ambient Glow -->
+  <rect x="0" y="0" width="800" height="240" rx="14" fill="url(#heroBg)" stroke="#1f2937" stroke-width="1.3"/>
+  <rect x="0" y="0" width="800" height="240" rx="14" fill="url(#heroGrid)"/>
+  <rect x="0" y="0" width="800" height="240" rx="14" fill="url(#glowLeft)"/>
+  <rect x="0" y="0" width="800" height="240" rx="14" fill="url(#glowRight)"/>
 
-  <!-- Left Career Info / Badges -->
-  <g transform="translate(135, 0)">
-    <!-- Name -->
-    <text x="0" y="60" class="title">PRITAM PALIT</text>
-    
-    <!-- Subtitle -->
-    <text x="0" y="86" class="subtitle">DATA ANALYST • BUSINESS ANALYST • MIS ANALYST</text>
-    
-    <!-- Microsoft PL-300 Certification Badge -->
-    <g transform="translate(0, 108)">
-      <rect x="0" y="0" width="138" height="20" rx="10" fill="#ffbd2e" opacity="0.12" />
-      <rect x="0" y="0" width="138" height="20" rx="10" fill="none" stroke="#ffbd2e" stroke-width="0.8" />
-      <text x="69" y="13" font-family="-apple-system, sans-serif" font-size="8.5" font-weight="bold" fill="#ffbd2e" text-anchor="middle">🏅 MICROSOFT PL-300</text>
-    </g>
-
-    <!-- Google Data Analytics Certification Badge -->
-    <g transform="translate(148, 108)">
-      <rect x="0" y="0" width="168" height="20" rx="10" fill="#58a6ff" opacity="0.12" />
-      <rect x="0" y="0" width="168" height="20" rx="10" fill="none" stroke="#58a6ff" stroke-width="0.8" />
-      <text x="84" y="13" font-family="-apple-system, sans-serif" font-size="8.5" font-weight="bold" fill="#58a6ff" text-anchor="middle">🏅 GOOGLE DATA ANALYTICS</text>
-    </g>
+  <!-- Sweeping Shimmer Wave -->
+  <g clip-path="url(#heroClip)">
+    <polygon points="-160,0 -40,0 60,240 -60,240" fill="url(#shimmerGrad)">
+      <animateTransform attributeName="transform" type="translate" from="-80 0" to="1040 0" dur="7s" repeatCount="indefinite"/>
+    </polygon>
   </g>
 
-  <!-- Right Telemetry Panel -->
-  <g transform="translate(635, 45)">
-    <text x="0" y="15" class="hud-text">LOC : BANGALORE, IN</text>
-    <text x="0" y="32" class="hud-text">LAT : 12.8452° N</text>
-    <text x="0" y="49" class="hud-text">LON : 77.6602° E</text>
-    <text x="0" y="66" class="hud-text">STAT: ACTIVELY SEEKING</text>
-    
-    <!-- Status Indicator -->
-    <g transform="translate(0, 85)">
-      <circle cx="5" cy="-3" r="4.5" class="pulse-dot" />
-      <circle cx="5" cy="-3" r="7" fill="none" stroke="#238636" stroke-width="1.2" opacity="0.5">
-        <animate attributeName="r" from="4.5" to="11" dur="2s" repeatCount="indefinite" />
-        <animate attributeName="opacity" from="0.5" to="0" dur="2s" repeatCount="indefinite" />
-      </circle>
-      <text x="20" y="1" class="hud-text">SYS_ONLINE</text>
-    </g>
+  <!-- Tech Corner Brackets -->
+  <path d="M 14 28 L 14 14 L 28 14" fill="none" stroke="#00f5d4" stroke-width="1.6" stroke-opacity="0.75"/>
+  <path d="M 772 14 L 786 14 L 786 28" fill="none" stroke="#c084fc" stroke-width="1.6" stroke-opacity="0.75"/>
+  <path d="M 14 212 L 14 226 L 28 226" fill="none" stroke="#2ee59d" stroke-width="1.6" stroke-opacity="0.75"/>
+  <path d="M 772 226 L 786 226 L 786 212" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-opacity="0.75"/>
+
+  <!-- LEFT: 3D Animated Isometric Hologram Cube + Orbital Telemetry Rings -->
+  <circle cx="90" cy="120" r="64" fill="none" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="90" cy="120" r="56" fill="none" stroke="#00f5d4" stroke-width="1.1" stroke-dasharray="10 8" opacity="0.4">
+    <animateTransform attributeName="transform" type="rotate" from="0 90 120" to="360 90 120" dur="22s" repeatCount="indefinite"/>
+  </circle>
+
+  <g class="cube-float">
+    <!-- Outer Translucent Glass Cube -->
+    <polygon points="57.1,114.3 90.0,135.6 90.0,163.0 57.1,141.7" fill="#0284c7" fill-opacity="0.28" stroke="#38bdf8" stroke-width="1.1" stroke-opacity="0.75"/>
+    <polygon points="90.0,135.6 122.9,114.3 122.9,141.7 90.0,163.0" fill="#6d28d9" fill-opacity="0.28" stroke="#c084fc" stroke-width="1.1" stroke-opacity="0.75"/>
+    <polygon points="90.0,93.0 122.9,114.3 90.0,135.6 57.1,114.3" fill="#00f5d4" fill-opacity="0.32" stroke="#5eead4" stroke-width="1.2" stroke-opacity="0.9"/>
+    <!-- Glowing Inner Core Cube -->
+    <polygon points="73.5,121.2 90.0,131.8 90.0,145.5 73.5,134.8" fill="#10b981" fill-opacity="0.75" stroke="#6ee7b7" stroke-width="0.9"/>
+    <polygon points="90.0,131.8 106.5,121.2 106.5,134.8 90.0,145.5" fill="#7c3aed" fill-opacity="0.8" stroke="#d8b4fe" stroke-width="0.9"/>
+    <polygon points="90.0,110.5 106.5,121.2 90.0,131.8 73.5,121.2" fill="#00f5d4" fill-opacity="0.92" stroke="#ffffff" stroke-width="0.9"/>
   </g>
 
-  <!-- Corner Brackets -->
-  <path d="M 10 15 L 20 15 M 10 15 L 10 25" stroke="#30363d" stroke-width="1.2" fill="none" />
-  <path d="M 790 15 L 780 15 M 790 15 L 790 25" stroke="#30363d" stroke-width="1.2" fill="none" />
-  <path d="M 10 165 L 20 165 M 10 165 L 10 155" stroke="#30363d" stroke-width="1.2" fill="none" />
-  <path d="M 790 165 L 780 165 M 790 165 L 790 155" stroke="#30363d" stroke-width="1.2" fill="none" />
+  <!-- Tilted Orbital Track & Streaming Data Satellites -->
+  <g transform="rotate(-16 90 122)">
+    <path id="satOrbit" d="M 34,122 A 56,22 0 1,0 146,122 A 56,22 0 1,0 34,122 Z" fill="none" stroke="#38bdf8" stroke-width="0.9" stroke-opacity="0.45" stroke-dasharray="3 3"/>
+    <circle r="3.2" fill="#2ee59d">
+      <animateMotion dur="4.8s" repeatCount="indefinite"><mpath href="#satOrbit"/></animateMotion>
+    </circle>
+    <circle r="2.8" fill="#f59e0b">
+      <animateMotion dur="4.8s" begin="2.4s" repeatCount="indefinite"><mpath href="#satOrbit"/></animateMotion>
+    </circle>
+  </g>
 
-  <!-- Stripe-Style Reflection Sweep -->
-  <defs>
-    <linearGradient id="header-sweep" x1="0%" y1="0%" x2="30%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
-      <stop offset="30%" stop-color="#ffffff" stop-opacity="0" />
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.05" />
-      <stop offset="70%" stop-color="#ffffff" stop-opacity="0" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
-    </linearGradient>
-  </defs>
-  <rect width="800" height="180" fill="url(#header-sweep)" pointer-events="none" rx="12">
-    <animate attributeName="x" from="-800" to="800" dur="9s" repeatCount="indefinite" />
-  </rect>
+  <text x="90" y="206" text-anchor="middle" class="mono" font-size="8.8" font-weight="700" fill="#38bdf8" letter-spacing="1.2">[ ANALYTICS CORE ]</text>
 
-  <rect width="800" height="180" class="border" />
+  <!-- CENTER: Identity & Value Proposition -->
+  <circle cx="174" cy="44" r="3.8" fill="#2ee59d" class="beacon"/>
+  <text x="185" y="47.5" class="mono" font-size="9.5" font-weight="700" fill="#2ee59d" letter-spacing="0.8">DATA ANALYST · ANALYTICS ENGINEER · BI ARCHITECT</text>
+
+  <text x="168" y="94" class="sans" font-size="38" font-weight="900" fill="url(#nameGrad)" letter-spacing="2.2">PRITAM PALIT</text>
+  <rect x="168" y="106" width="386" height="2.2" rx="1.1" fill="url(#ruleGrad)" opacity="0.8"/>
+
+  <text x="168" y="128" class="sans" font-size="11.8" font-weight="600" fill="#e2e8f0">Cloud SQL Warehouses · Causal Experimentation · Enterprise BI &amp; MIS</text>
+  <text x="168" y="148" class="mono" font-size="9.6" fill="#94a3b8">Ex-HDFC Life &amp; Coding Ninjas · 1+ Yrs Experience · Production CI Portfolio</text>
+
+  <rect x="168" y="176" width="96" height="24" rx="6" fill="#0d1420" stroke="#f59e0b" stroke-opacity="0.55"/><circle cx="178" cy="188" r="2.5" fill="#f59e0b"/><text x="187" y="191.5" class="pill-txt" fill="#e2e8f0">MS PL-300 BI</text><rect x="272" y="176" width="112" height="24" rx="6" fill="#0d1420" stroke="#2ee59d" stroke-opacity="0.55"/><circle cx="282" cy="188" r="2.5" fill="#2ee59d"/><text x="291" y="191.5" class="pill-txt" fill="#e2e8f0">64/64 LIVE APPS</text><rect x="392" y="176" width="152" height="24" rx="6" fill="#0d1420" stroke="#00f5d4" stroke-opacity="0.55"/><circle cx="402" cy="188" r="2.5" fill="#00f5d4"/><text x="411" y="191.5" class="pill-txt" fill="#e2e8f0">BIGQUERY · DBT · DUCKDB</text>
+
+  <!-- RIGHT: Live Command Telemetry Terminal -->
+  <g transform="translate(578, 28)">
+    <rect x="0" y="0" width="196" height="184" rx="10" fill="#090e17" fill-opacity="0.92" stroke="#243044" stroke-width="1.2"/>
+    <rect x="12" y="1" width="172" height="2.4" rx="1.2" fill="#00f5d4"/>
+    <circle cx="16" cy="18" r="3" fill="#2ee59d" class="beacon"/>
+    <text x="25" y="21.5" class="mono" font-size="8.8" font-weight="800" fill="#e2e8f0">SYS_TELEMETRY</text>
+    <text x="184" y="21.5" text-anchor="end" class="mono" font-size="8.2" font-weight="700" fill="#2ee59d">ONLINE</text>
+    <line x1="12" y1="30" x2="184" y2="30" stroke="#1e293b"/>
+
+    <text x="12" y="48" class="mono" font-size="8.8" fill="#64748b">LOC  :</text>
+    <text x="52" y="48" class="mono" font-size="8.8" font-weight="700" fill="#cbd5e1">BENGALURU, IN</text>
+
+    <text x="12" y="65" class="mono" font-size="8.8" fill="#64748b">FOCUS:</text>
+    <text x="52" y="65" class="mono" font-size="8.8" font-weight="700" fill="#00f5d4">DA / BA / MIS</text>
+
+    <text x="12" y="82" class="mono" font-size="8.8" fill="#64748b">CLOUD:</text>
+    <text x="52" y="82" class="mono" font-size="8.8" font-weight="700" fill="#2ee59d">64 LIVE PORTALS</text>
+
+    <text x="12" y="99" class="mono" font-size="8.8" fill="#64748b">CERT :</text>
+    <text x="52" y="99" class="mono" font-size="8.8" font-weight="700" fill="#fbbf24">MS PL-300 PASSED</text>
+
+    <text x="12" y="116" class="mono" font-size="8.8" fill="#64748b">STAT :</text>
+    <text x="52" y="116" class="mono" font-size="8.8" font-weight="700" fill="#c084fc">OPEN TO HIRE</text>
+
+    <!-- Live animated wave pulse -->
+    <rect x="12" y="128" width="172" height="44" rx="6" fill="#060911" stroke="#1e293b"/>
+    <polyline points="20,140 27,138 34,138 41,138 48,138 55,142 62,149 69,150 76,145 83,139 90,138 97,138 104,138 111,138 118,142 125,149 132,150 139,145 146,139 153,138 160,138 167,138 174,138" fill="none" stroke="#00f5d4" stroke-width="1.5" class="spark"/>
+    <text x="98" y="164" text-anchor="middle" class="mono" font-size="7.8" font-weight="700" fill="#64748b">65 REPOS · 439 CONTRIBS</text>
+  </g>
 </svg>

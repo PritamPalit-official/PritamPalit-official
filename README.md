@@ -5,19 +5,13 @@
 
 <br>
 
-<!-- Contact Badges -->
+<!-- Contact & Portfolio Badges (zero whitespace inside <a> tags to prevent blue underline dots) -->
 <div align="center">
-  <a href="https://www.linkedin.com/in/pritam-palit-77b2071b4/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:pritampalit02@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/PritamPalit-official">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <a href="https://www.linkedin.com/in/pritam-palit-77b2071b4/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=161B22" alt="LinkedIn" /></a>
+  <a href="https://public.tableau.com/app/profile/pritam.palit/vizzes"><img src="https://img.shields.io/badge/Tableau_Public-Live_Vizzes-E97627?style=for-the-badge&amp;logo=tableau&amp;logoColor=E97627&amp;labelColor=161B22" alt="Tableau Public" /></a>
+  <a href="https://share.streamlit.io/"><img src="https://img.shields.io/badge/Streamlit-64_Live_Apps-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=FF4B4B&amp;labelColor=161B22" alt="Streamlit 64 Live Apps" /></a>
+  <a href="mailto:pritampalit02@gmail.com"><img src="https://img.shields.io/badge/Email-pritampalit02%40gmail.com-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;labelColor=161B22" alt="Email" /></a>
+  <a href="https://github.com/PritamPalit-official?tab=repositories"><img src="https://img.shields.io/badge/GitHub-65_Repositories-38BDF8?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=161B22" alt="GitHub" /></a>
 </div>
 
 <br>
