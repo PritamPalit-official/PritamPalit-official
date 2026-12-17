@@ -11,7 +11,7 @@ OUT_SVG = Path(__file__).resolve().parent.parent / "assets" / "architecture_topo
 def build_architecture_svg() -> str:
     stages = [
         {
-            "num": "STAGE 01",
+            "num": "01",
             "title": "INGESTION & QA",
             "color": "#2ee59d",
             "glow": "rgba(46,229,157,0.18)",
@@ -25,7 +25,7 @@ def build_architecture_svg() -> str:
             "footer": "0.00 Residual Integrity",
         },
         {
-            "num": "STAGE 02",
+            "num": "02",
             "title": "CLOUD LAKEHOUSE",
             "color": "#00f5d4",
             "glow": "rgba(0,245,212,0.18)",
@@ -39,7 +39,7 @@ def build_architecture_svg() -> str:
             "footer": "92.4% Byte Pruning",
         },
         {
-            "num": "STAGE 03",
+            "num": "03",
             "title": "CAUSAL & RISK AI",
             "color": "#c084fc",
             "glow": "rgba(192,132,252,0.18)",
@@ -53,7 +53,7 @@ def build_architecture_svg() -> str:
             "footer": "-48.8% Variance Cut",
         },
         {
-            "num": "STAGE 04",
+            "num": "04",
             "title": "DECISION PORTALS",
             "color": "#f59e0b",
             "glow": "rgba(245,158,11,0.18)",
@@ -88,8 +88,9 @@ def build_architecture_svg() -> str:
             f'<g class="stage">'
             f'<rect x="{x}" y="68" width="{w}" height="250" rx="11" fill="#090e17" stroke="#243044" stroke-width="1.3"/>'
             f'<rect x="{x + 12}" y="69" width="{w - 24}" height="2.8" rx="1.4" fill="{col}"/>'
-            f'<text x="{x + 12}" y="86" class="stage-num" fill="{col}">{s["num"]}</text>'
-            f'<text x="{x + w - 12}" y="86" text-anchor="end" class="stage-title">{escape(s["title"])}</text>'
+            f'<rect x="{x + 10}" y="75" width="22" height="15" rx="4" fill="{col}" fill-opacity="0.16" stroke="{col}" stroke-opacity="0.55" stroke-width="0.8"/>'
+            f'<text x="{x + 21}" y="85.5" text-anchor="middle" class="stage-num" fill="{col}">{s["num"]}</text>'
+            f'<text x="{x + w - 10}" y="86" text-anchor="end" class="stage-title">{escape(s["title"])}</text>'
             f'<line x1="{x + 10}" y1="95" x2="{x + w - 10}" y2="95" stroke="#1e293b" stroke-width="1"/>'
             f'{"".join(nodes_svg)}'
             f'<rect x="{x + 10}" y="284" width="{w - 20}" height="24" rx="6" fill="#0f172a" stroke="{col}" stroke-opacity="0.45"/>'
@@ -166,7 +167,7 @@ def build_architecture_svg() -> str:
     .sans {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }}
     .mono {{ font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }}
     .stage-num {{ font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 9px; font-weight: 800; letter-spacing: 0.7px; }}
-    .stage-title {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 9.5px; font-weight: 800; fill: #e2e8f0; letter-spacing: 0.4px; }}
+    .stage-title {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 9.2px; font-weight: 800; fill: #e2e8f0; letter-spacing: 0.35px; }}
     .node-title {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #f8fafc; }}
     .node-sub {{ font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 8.8px; font-weight: 500; fill: #94a3b8; }}
     .footer-txt {{ font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 9.2px; font-weight: 700; }}
