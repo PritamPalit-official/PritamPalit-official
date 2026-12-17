@@ -131,46 +131,37 @@ I build interactive analytics applications to filter, slice, and draw insights f
 
 ---
 
-## 🏅 Verifiable Professional Credentials
+## 🏅 Verified Credentials &amp; Academic Foundation
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/pl300_badge.svg" width="800" alt="Microsoft PL-300 Certification" />
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/credentials_vault.svg" width="800" alt="Microsoft PL-300 &amp; Analytics Credentials Vault" />
 </div>
 
-<br>
-
-## 🎓 Education & Certifications
-- 🏫 **B.Tech in Electronics & Communication Engineering** — JIS College of Engineering, Kalyani, West Bengal *(2020 – 2024)*
-- 🏅 **Google Data Analytics Professional Certificate** — Coursera
-- 🏅 **SQL for Data Science** — DataCamp
-- 🏅 **Excel for Data Analysis** — Udemy
-- 🏅 **Data Science & Machine Learning Certificate** — Scaler *(In Progress)*
-  <details>
-    <summary><b>🔍 View Scaler Skill Mastery Certificates (SQL, Python Libraries, EDA)</b></summary>
-    <br>
-    <table width="100%">
-      <tr>
-        <td width="33.3%" align="center" valign="top">
-          <h5>📊 SQL Mastery</h5>
-          <a href="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/scaler_sql.png" target="_blank">
-            <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/scaler_sql.png" width="100%" alt="Scaler SQL Mastery" />
-          </a>
-        </td>
-        <td width="33.3%" align="center" valign="top">
-          <h5>🐍 Python Libraries</h5>
-          <a href="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/scaler_python_libraries.png" target="_blank">
-            <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/scaler_python_libraries.png" width="100%" alt="Scaler Python Libraries Mastery" />
-          </a>
-        </td>
-        <td width="33.3%" align="center" valign="top">
-          <h5>📈 EDA Fundamentals</h5>
-          <a href="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/scaler_eda_fundamentals.png" target="_blank">
-            <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/scaler_eda_fundamentals.png" width="100%" alt="Scaler EDA Fundamentals Mastery" />
-          </a>
-        </td>
-      </tr>
-    </table>
-  </details>
-- 🏅 **Microsoft Power BI Data Analyst Associate (PL-300)** — Microsoft
+<details>
+  <summary><b>🔍 View Verified Scaler Skill Mastery Certificates (SQL, Python Libraries, EDA)</b></summary>
+  <br>
+  <table width="100%">
+    <tr>
+      <td width="33.3%" align="center" valign="top">
+        <h5>📊 SQL Mastery</h5>
+        <a href="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/scaler_sql.png" target="_blank">
+          <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/scaler_sql.png" width="100%" alt="Scaler SQL Mastery" />
+        </a>
+      </td>
+      <td width="33.3%" align="center" valign="top">
+        <h5>🐍 Python Libraries</h5>
+        <a href="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/scaler_python_libraries.png" target="_blank">
+          <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/scaler_python_libraries.png" width="100%" alt="Scaler Python Libraries Mastery" />
+        </a>
+      </td>
+      <td width="33.3%" align="center" valign="top">
+        <h5>📈 EDA Fundamentals</h5>
+        <a href="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/scaler_eda_fundamentals.png" target="_blank">
+          <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/scaler_eda_fundamentals.png" width="100%" alt="Scaler EDA Fundamentals Mastery" />
+        </a>
+      </td>
+    </tr>
+  </table>
+</details>
 
 
 
