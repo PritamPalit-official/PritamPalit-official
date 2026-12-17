@@ -389,6 +389,13 @@ To ensure high-quality, structured development and adhere to industry standard c
 
 <br>
 
+## 🏔️ 2022–2026 Multi-Year 3D Velocity Horizon
+<div align="center">
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/multiyear_3d_footer.svg" width="800" alt="2022-2026 Multi-Year 3D Career &amp; Contribution Velocity Horizon" />
+</div>
+
+<br>
+
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=PritamPalit-official&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </div>
