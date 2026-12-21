@@ -7,6 +7,7 @@
 
 <!-- Contact & Portfolio Badges (zero whitespace inside <a> tags to prevent blue underline dots) -->
 <div align="center">
+  <a href="https://pritampalit-official.github.io/portfolio-2.0/"><img src="https://img.shields.io/badge/Portfolio_2.0-Editorial_Edition-E7DFD1?style=for-the-badge&amp;logo=vercel&amp;logoColor=E7DFD1&amp;labelColor=07080B" alt="Portfolio 2.0 Editorial Edition" /></a>
   <a href="https://pritampalit-official.github.io/"><img src="https://img.shields.io/badge/3D_Interactive_Portal-Launch_Observatory-10B981?style=for-the-badge&amp;logo=three.js&amp;logoColor=10B981&amp;labelColor=0B1220" alt="3D Interactive Portal" /></a>
   <a href="https://www.linkedin.com/in/pritam-palit-77b2071b4/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=161B22" alt="LinkedIn" /></a>
   <a href="https://public.tableau.com/app/profile/pritam.palit/vizzes"><img src="https://img.shields.io/badge/Tableau_Public-Live_Vizzes-E97627?style=for-the-badge&amp;logo=tableau&amp;logoColor=E97627&amp;labelColor=161B22" alt="Tableau Public" /></a>
