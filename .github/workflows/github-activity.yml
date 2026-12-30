@@ -28,12 +28,13 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python update_activity.py
+          python scripts/generate_header_svg.py
           python scripts/audit_profile.py
         
       - name: Commit and Push Changes
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add README.md
+          git add README.md header.svg
           git diff-index --quiet HEAD || git commit -m "chore: Update recent activity feed"
           git push

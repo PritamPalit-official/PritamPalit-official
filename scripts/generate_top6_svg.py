@@ -153,8 +153,8 @@ def build_top6_svg() -> str:
 
   <!-- Top Header -->
   <circle cx="28" cy="24" r="3.6" fill="#2ee59d" class="pulse"/>
-  <text x="40" y="28" class="sans" font-size="13.2" font-weight="800" fill="#f8fafc" letter-spacing="0.4">PINNED TOP-6 PRODUCTION FLAGSHIPS</text>
-  <text x="784" y="27.5" text-anchor="end" class="mono" font-size="9" font-weight="700" fill="#94a3b8">SQL WAREHOUSES · BI COCKPITS · CAUSAL AI · EXCEL MIS</text>
+  <text x="40" y="28" class="sans" font-size="13.2" font-weight="800" fill="#f8fafc" letter-spacing="0.4">PINNED TOP-6 PRODUCTION FLAGSHIPS · LEVEL-10 CI</text>
+  <text x="784" y="27.5" text-anchor="end" class="mono" font-size="8.6" font-weight="700" fill="#2ee59d">6/6 LIVE STREAMLIT · TABLEAU · PORTALS</text>
   <rect x="16" y="38" width="768" height="1.6" rx="0.8" fill="url(#hdrBar)" opacity="0.65"/>
 
   {"".join(cards_svg)}

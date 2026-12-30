@@ -1,6 +1,6 @@
 <!-- Greeting & Interactive 3D Portal Hero -->
 <div align="center">
-  <a href="https://pritampalit-official.github.io/" title="Launch Interactive 3D Celestial Observatory 1.0 (Tier-30 · 5,00,000 Pts)"><img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/header.svg?v=500" width="800" alt="Pritam Palit — Click to Launch Tier-30 Celestial Observatory" /></a>
+  <a href="https://pritampalit-official.github.io/" title="Launch Interactive 3D Celestial Observatory 1.0 (Tier-30 · 5,00,000 Pts)"><img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/header.svg?v=650" width="800" alt="Pritam Palit — Click to Launch Tier-30 Celestial Observatory" /></a>
 </div>
 
 <br>
@@ -22,8 +22,9 @@
 <!-- Quick Section Index -->
 <p align="center">
   <a href="#-dual-tier-30-interactive-portfolio-ecosystem"><b>Portals (2×500K)</b></a> ·
+  <a href="#-recruiter-command--fast-track-eval-deck"><b>Recruiter Deck</b></a> ·
   <a href="#-professional-experience"><b>Experience</b></a> ·
-  <a href="#-technical-skills--production-stack-architecture"><b>Stack</b></a> ·
+  <a href="#-technical-skills--production-stack-architecture"><b>Stack &amp; Radar</b></a> ·
   <a href="#-end-to-end-analytics--decision-architecture-animated-dataflow"><b>Architecture</b></a> ·
   <a href="#-top-6-pinned-production-flagships-level-10-ci--live-portals--verified-impact"><b>Top-6 Pins</b></a> ·
   <a href="#-engineering-telemetry--portfolio-footprint"><b>Telemetry</b></a> ·
@@ -72,6 +73,25 @@
 
 ---
 
+## 🎯 Recruiter Command &amp; Fast-Track Eval Deck
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/recruiter_command_deck.svg?v=650" width="800" alt="Recruiter Role Readiness &amp; Fast-Track Evaluation Deck" />
+</div>
+
+<details>
+  <summary><b>⚡ Instant Role-Match Tracks (Click to Expand Direct Proof Links)</b></summary>
+  <br>
+  <ul>
+    <li><b>Data Analyst / Business Analyst:</b> <a href="https://github.com/PritamPalit-official/automated-mis-reconciliation-engine">3-Way ERP MIS Close</a> (<code>0.00</code> diff across 46.7k lines) · <a href="https://github.com/PritamPalit-official/ab-uplift-toolkit">A/B &amp; CUPED Uplift</a> (-48.8% variance) · <a href="https://pritampalit-official.github.io/portfolio-2.0/">Atelier 2.0 500K</a></li>
+    <li><b>Analytics Engineer (SQL + dbt + Lakehouse):</b> <a href="https://github.com/PritamPalit-official/ga4-dbt-clickstream-warehouse">GA4 BigQuery + dbt</a> (92.38% pruning, 16/16 dbt tests) · <a href="https://github.com/PritamPalit-official/competitor-price-scd2-warehouse">SCD-2 Warehouse</a> · <a href="https://github.com/PritamPalit-official/mandi-data-quality">27-Rule SQL DQ</a></li>
+    <li><b>BI &amp; MIS Architect (MS PL-300 + Tableau):</b> <a href="https://github.com/PritamPalit-official/banking-nim-alm-rls-cockpit">Banking ALM Star Schema + RLS</a> · <a href="https://github.com/PritamPalit-official/synthea-care-gap-clinical-cockpit">Synthea Nested LODs</a> · <a href="https://github.com/PritamPalit-official/powerquery-control-total-mis-pack">Power Query M R1–R6 Pack</a></li>
+    <li><b>Quantitative Risk &amp; Causal Data Science:</b> <a href="https://github.com/PritamPalit-official/fintech-credit-scorecard-optimizer">Fintech Credit Scorecard (KS 61%)</a> · <a href="https://github.com/PritamPalit-official/payment-fraud-velocity-engine">Payment Fraud PR-AUC 0.956</a> · <a href="https://github.com/PritamPalit-official/psm-doubly-robust-causal-engine">Doubly-Robust AIPW + Rosenbaum</a></li>
+  </ul>
+</details>
+
+---
+
 ## 💼 Professional Experience
 
 <div align="center">
@@ -99,7 +119,13 @@
 ## 🛠️ Technical Skills &amp; Production Stack Architecture
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/tech_stack_matrix.svg?v=500" width="800" alt="Production Technical Stack &amp; Verified Proof Matrix" />
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/tech_stack_matrix.svg?v=650" width="800" alt="Production Technical Stack &amp; Verified Proof Matrix" />
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/skill_radar_constellation.svg?v=650" width="800" alt="6-Axis Engineering Proficiency Radar &amp; Production Constellation Mesh" />
 </div>
 
 <br>
@@ -127,17 +153,23 @@
 
 <br>
 
-## ⚙️ Core Technical Methodologies &amp; Best Practices (Hover to explore!)
+## ⚙️ Core Technical Methodologies &amp; Engineering Standard
 <div align="center">
-  <!-- Interactive Technical Methodologies Cards SVG -->
-  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/methodologies.svg" width="800" alt="Technical Methodologies" />
+  <!-- 6-Stage Production Analytics Engineering Standard SVG -->
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/methodologies.svg?v=650" width="800" alt="6-Stage Production Analytics Engineering Standard" />
 </div>
 
 <br>
 
 ---
 
-## 🎛️ Interactive Case Studies & BI Dashboards
+## 🎛️ Interactive Case Studies &amp; 64-App Domain Atlas
+<div align="center">
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/case_study_atlas.svg?v=650" width="800" alt="64/64 Streamlit Cloud Apps &amp; Interactive Case Study Atlas" />
+</div>
+
+<br>
+
 I build interactive analytics applications to filter, slice, and draw insights from datasets:
 
 <table width="100%">
@@ -177,7 +209,7 @@ I build interactive analytics applications to filter, slice, and draw insights f
 
 ## 🏅 Verified Credentials &amp; Academic Foundation
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/credentials_vault.svg" width="800" alt="Microsoft PL-300 &amp; Analytics Credentials Vault" />
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/credentials_vault.svg?v=650" width="800" alt="Microsoft PL-300 &amp; Analytics Credentials Vault" />
 </div>
 
 <details>
@@ -252,7 +284,7 @@ To ensure high-quality, structured development and adhere to industry standard c
 ## 📌 Top 6 Pinned Production Flagships (Level 10 CI · Live Portals · Verified Impact)
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/pinned_top6_matrix.svg" width="800" alt="Pinned Top-6 Production Flagships Matrix" />
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/pinned_top6_matrix.svg?v=650" width="800" alt="Pinned Top-6 Production Flagships Matrix" />
 </div>
 
 <br>

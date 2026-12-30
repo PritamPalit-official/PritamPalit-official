@@ -1,10 +1,11 @@
-"""Static Integrity, SVG Well-Formedness & Link Hygiene Audit for Profile Overview Repo."""
+"""Static Integrity, SVG Well-Formedness, ViewBox & Link Hygiene Audit for Profile Overview Repo."""
 
 from __future__ import annotations
 
 import re
 import sys
 import xml.etree.ElementTree as ET
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -13,17 +14,26 @@ ROOT = Path(__file__).resolve().parent.parent
 def main() -> int:
     errors: list[str] = []
 
-    # 1. Verify all SVG files parse cleanly as valid XML with <svg> root
+    # 1. Verify all SVG files parse cleanly as valid XML, have valid viewBox, and zero duplicate internal IDs
     svg_files = sorted(list(ROOT.glob("*.svg")) + list((ROOT / "assets").glob("*.svg")))
     if not svg_files:
         errors.append("No SVG files found in profile repository.")
     for svg in svg_files:
+        text = svg.read_text(encoding="utf-8")
         try:
             tree = ET.parse(svg)
-            if not tree.getroot().tag.endswith("svg"):
+            root = tree.getroot()
+            if not root.tag.endswith("svg"):
                 errors.append(f"{svg.name}: root element is not <svg>")
+            if not root.attrib.get("viewBox"):
+                errors.append(f"{svg.name}: missing viewBox attribute")
         except Exception as exc:
             errors.append(f"Invalid XML in {svg.relative_to(ROOT)}: {exc}")
+
+        svg_ids = re.findall(r'\bid="([^"]+)"', text)
+        dups = [k for k, v in Counter(svg_ids).items() if v > 1]
+        if dups:
+            errors.append(f"Duplicate SVG element IDs in {svg.name}: {dups}")
 
     # 2. Verify every local raw.githubusercontent image in README.md resolves on disk
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
