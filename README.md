@@ -1,33 +1,81 @@
 <!-- Greeting & Interactive 3D Portal Hero -->
 <div align="center">
-  <a href="https://pritampalit-official.github.io/" title="Launch Interactive 3D Analytics Command Observatory"><img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/header.svg" width="800" alt="Pritam Palit — Click to Launch 3D Portfolio Portal" /></a>
+  <a href="https://pritampalit-official.github.io/" title="Launch Interactive 3D Celestial Observatory 1.0 (Tier-30 · 5,00,000 Pts)"><img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/header.svg?v=500" width="800" alt="Pritam Palit — Click to Launch Tier-30 Celestial Observatory" /></a>
 </div>
 
 <br>
 
-<!-- Contact & Portfolio Badges (zero whitespace inside <a> tags to prevent blue underline dots) -->
+<!-- Contact & Tier-30 Dual-Portal Badges (zero whitespace inside <a> tags to prevent blue underline dots) -->
 <div align="center">
-  <a href="https://pritampalit-official.github.io/portfolio-2.0/"><img src="https://img.shields.io/badge/Portfolio_2.0-Editorial_Edition-E7DFD1?style=for-the-badge&amp;logo=vercel&amp;logoColor=E7DFD1&amp;labelColor=07080B" alt="Portfolio 2.0 Editorial Edition" /></a>
-  <a href="https://pritampalit-official.github.io/"><img src="https://img.shields.io/badge/3D_Interactive_Portal-Launch_Observatory-10B981?style=for-the-badge&amp;logo=three.js&amp;logoColor=10B981&amp;labelColor=0B1220" alt="3D Interactive Portal" /></a>
-  <a href="https://www.linkedin.com/in/pritam-palit-77b2071b4/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=161B22" alt="LinkedIn" /></a>
+  <a href="https://pritampalit-official.github.io/"><img src="https://img.shields.io/badge/Observatory_1.0-Tier_30_500K_%E2%88%9E-10B981?style=for-the-badge&amp;logo=three.js&amp;logoColor=10B981&amp;labelColor=0B1220" alt="Celestial Observatory 1.0 Tier-30 500K" /></a>
+  <a href="https://pritampalit-official.github.io/portfolio-2.0/"><img src="https://img.shields.io/badge/Atelier_2.0-v500.0_500K_%E2%88%9E-E7DFD1?style=for-the-badge&amp;logo=vercel&amp;logoColor=E7DFD1&amp;labelColor=07080B" alt="Sovereign Data Atelier 2.0 v500.0" /></a>
+  <a href="https://github.com/PritamPalit-official?tab=repositories"><img src="https://img.shields.io/badge/GitHub-67_Repositories-38BDF8?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=161B22" alt="GitHub 67 Repositories" /></a>
+  <a href="https://share.streamlit.io/"><img src="https://img.shields.io/badge/Streamlit-64%2F64_Live_Apps-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=FF4B4B&amp;labelColor=161B22" alt="Streamlit 64 Live Apps" /></a>
+  <br>
   <a href="https://public.tableau.com/app/profile/pritam.palit/vizzes"><img src="https://img.shields.io/badge/Tableau_Public-Live_Vizzes-E97627?style=for-the-badge&amp;logo=tableau&amp;logoColor=E97627&amp;labelColor=161B22" alt="Tableau Public" /></a>
-  <a href="https://share.streamlit.io/"><img src="https://img.shields.io/badge/Streamlit-64_Live_Apps-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=FF4B4B&amp;labelColor=161B22" alt="Streamlit 64 Live Apps" /></a>
+  <a href="https://www.linkedin.com/in/pritam-palit-77b2071b4/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=161B22" alt="LinkedIn" /></a>
   <a href="mailto:pritampalit02@gmail.com"><img src="https://img.shields.io/badge/Email-pritampalit02%40gmail.com-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;labelColor=161B22" alt="Email" /></a>
-  <a href="https://github.com/PritamPalit-official?tab=repositories"><img src="https://img.shields.io/badge/GitHub-65_Repositories-38BDF8?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=161B22" alt="GitHub" /></a>
 </div>
 
 <br>
+
+<!-- Quick Section Index -->
+<p align="center">
+  <a href="#-dual-tier-30-interactive-portfolio-ecosystem"><b>Portals (2×500K)</b></a> ·
+  <a href="#-professional-experience"><b>Experience</b></a> ·
+  <a href="#-technical-skills--production-stack-architecture"><b>Stack</b></a> ·
+  <a href="#-end-to-end-analytics--decision-architecture-animated-dataflow"><b>Architecture</b></a> ·
+  <a href="#-top-6-pinned-production-flagships-level-10-ci--live-portals--verified-impact"><b>Top-6 Pins</b></a> ·
+  <a href="#-engineering-telemetry--portfolio-footprint"><b>Telemetry</b></a> ·
+  <a href="#-3d-isometric-contribution-skyline--telemetry"><b>3D Skyline</b></a> ·
+  <a href="#-verified-credentials--academic-foundation"><b>Credentials</b></a>
+</p>
 
 <p align="center">
   <b>Data Analyst | Business Analyst | MIS Analyst with 1+ year of combined professional experience in KPI dashboards, business reporting, SQL, and statistical analysis across BFSI, e-commerce, and digital business environments.</b>
 </p>
+
+<!-- Executive KPI Summary Strip -->
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="center">Interactive Realms</th>
+      <th align="center">Live Calculators &amp; Labs</th>
+      <th align="center">Streamlit Cloud Coverage</th>
+      <th align="center">Financial Reconciliation</th>
+      <th align="center">HDFC Life KPI Impact</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><b>10,000 Realms</b><br><sub>2 × 5,00,000 Pts (Tier-30)</sub></td>
+      <td align="center"><b>165 Engines / Studios</b><br><sub>124 War-Room + 41 Atelier Labs</sub></td>
+      <td align="center"><b>64 / 64 Apps (100%)</b><br><sub>Every project repo deployed</sub></td>
+      <td align="center"><b>$0.00 / ₹0.00 Drift</b><br><sub>500× BigInt + dbt 16/16 Tests</sub></td>
+      <td align="center"><b>-30% TAT · +12% Qual</b><br><sub>10K+ SQL rows · -40% Ad-Hoc</sub></td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+## 🌌 Dual Tier-30 Interactive Portfolio Ecosystem
+
+<div align="center">
+  <a href="https://pritampalit-official.github.io/" title="Explore 5,000 Realms in Observatory 1.0"><img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/dual_portal_showcase.svg?v=500" width="800" alt="Dual Tier-30 Interactive Portfolio Ecosystem (10,000 Realms · 10,00,000 Points)" /></a>
+</div>
+
+<div align="center">
+  <a href="https://pritampalit-official.github.io/"><img src="https://img.shields.io/badge/Launch_Observatory_1.0-124_War--Room_Engines-00F5D4?style=flat-square&amp;labelColor=090E17" alt="Launch Observatory 1.0" /></a>
+  <a href="https://pritampalit-official.github.io/portfolio-2.0/"><img src="https://img.shields.io/badge/Launch_Atelier_2.0-498_Pavilions_%C2%B7_Studios_A--V-E7DFD1?style=flat-square&amp;labelColor=090E17" alt="Launch Atelier 2.0" /></a>
+</div>
 
 ---
 
 ## 💼 Professional Experience
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/experience.svg" width="800" alt="Professional Experience Timeline" />
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/experience.svg?v=500" width="800" alt="Professional Experience Timeline" />
 </div>
 
 <br>
@@ -51,7 +99,7 @@
 ## 🛠️ Technical Skills &amp; Production Stack Architecture
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/tech_stack_matrix.svg" width="800" alt="Production Technical Stack &amp; Verified Proof Matrix" />
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/tech_stack_matrix.svg?v=500" width="800" alt="Production Technical Stack &amp; Verified Proof Matrix" />
 </div>
 
 <br>
@@ -74,7 +122,7 @@
 ## ⚡ End-to-End Analytics &amp; Decision Architecture (Animated Dataflow)
 <div align="center">
   <!-- Animated 4-Stage Production Analytics Architecture SVG -->
-  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/architecture_topology.svg" width="800" alt="End-to-End Analytics &amp; Decision Architecture" />
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/architecture_topology.svg?v=500" width="800" alt="End-to-End Analytics &amp; Decision Architecture" />
 </div>
 
 <br>
@@ -116,7 +164,7 @@ I build interactive analytics applications to filter, slice, and draw insights f
     </td>
     <td width="50%" valign="top">
       <h4>🚲 Yulu Bike Rental Demand</h4>
-      <p>Track hourly rental demand trends. Features an interactive **Live Hypothesis Testing Sandbox** (T-Test, ANOVA, Chi-Square).</p>
+      <p>Track hourly rental demand trends. Features an interactive <b>Live Hypothesis Testing Sandbox</b> (T-Test, ANOVA, Chi-Square).</p>
       <code>streamlit run app.py</code><br>
       👉 <b><a href="https://github.com/PritamPalit-official/Yulu-Bike_Sharing_BUSINESS_CASE_STUDY">Explore Repository</a></b>
     </td>
@@ -165,7 +213,7 @@ I build interactive analytics applications to filter, slice, and draw insights f
 
 ## 📈 Engineering Telemetry &amp; Portfolio Footprint
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/engineering_telemetry.svg" width="800" alt="Production Engineering Telemetry &amp; Portfolio Footprint" />
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/engineering_telemetry.svg?v=500" width="800" alt="Production Engineering Telemetry &amp; Portfolio Footprint" />
 </div>
 
 <br>
@@ -185,8 +233,8 @@ To ensure high-quality, structured development and adhere to industry standard c
 
 ## ⚡ Recent Activity
 <!--START_SECTION:activity-->
-- 📝 Pushed *"feat: transcend Sovereign Data Atelier 2.0 to 1,00,000-pt Tie..."* to [**portfolio-2.0**](https://github.com/PritamPalit-official/portfolio-2.0) (`main` · 2026-12-29)
-- 📝 Pushed *"feat: ascend Celestial Observatory to 1,00,000-pt Tier-16 Tra..."* to [**PritamPalit-official.github.io**](https://github.com/PritamPalit-official/PritamPalit-official.github.io) · [Live App](https://pritampalit-official.github.io/) (`main` · 2026-12-29)
+- 📝 Pushed *"feat(tier30): upgrade Sovereign Data Atelier 2.0 to 5,00,000 ..."* to [**portfolio-2.0**](https://github.com/PritamPalit-official/portfolio-2.0) (`main` · 2026-12-30)
+- 📝 Pushed *"feat(tier30): upgrade Celestial Observatory 1.0 to 5,00,000 P..."* to [**PritamPalit-official.github.io**](https://github.com/PritamPalit-official/PritamPalit-official.github.io) · [Live App](https://pritampalit-official.github.io/) (`main` · 2026-12-30)
 - 📝 Pushed *"docs: add live Streamlit link and improve KPI card grid respo..."* to [**powerquery-control-total-mis-pack**](https://github.com/PritamPalit-official/powerquery-control-total-mis-pack) · [Live App](https://pritampalit-powerquery-control-total-mis-pack.streamlit.app/) (`main` · 2026-12-17)
 - 📝 Pushed *"docs: add verified live Streamlit Cloud URL"* to [**Ninjacart-CV-Classification**](https://github.com/PritamPalit-official/Ninjacart-CV-Classification) · [Live App](https://pritampalit-official-ninjacart-cv-classification-app-8z568t.streamlit.app/) (`main` · 2026-12-16)
 - 📝 Pushed *"docs: add verified live Streamlit Cloud URL"* to [**Porter-NN-Regression**](https://github.com/PritamPalit-official/Porter-NN-Regression) · [Live App](https://pritampalit-official-porter-nn-regression-app-li6pat.streamlit.app/) (`main` · 2026-12-16)
@@ -196,7 +244,7 @@ To ensure high-quality, structured development and adhere to industry standard c
 
 ## 🌐 3D Isometric Contribution Skyline &amp; Telemetry
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/contribution_3d_skyline.svg?v=3" width="800" alt="3D Isometric Contribution Skyline &amp; Live Telemetry" />
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/contribution_3d_skyline.svg?v=500" width="800" alt="3D Isometric Contribution Skyline &amp; Live Telemetry" />
 </div>
 
 <br>
@@ -393,7 +441,7 @@ To ensure high-quality, structured development and adhere to industry standard c
 
 ## 🏔️ 2022–2026 Multi-Year 3D Velocity Horizon
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/multiyear_3d_footer.svg" width="800" alt="2022-2026 Multi-Year 3D Career &amp; Contribution Velocity Horizon" />
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/multiyear_3d_footer.svg?v=500" width="800" alt="2022-2026 Multi-Year 3D Career &amp; Contribution Velocity Horizon" />
 </div>
 
 <br>

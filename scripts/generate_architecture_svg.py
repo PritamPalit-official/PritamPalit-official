@@ -60,11 +60,11 @@ def build_architecture_svg() -> str:
             "x": 614,
             "w": 166,
             "nodes": [
-                ("Power BI (PL-300)", "DAX Calc Groups · RLS"),
-                ("Tableau Public", "Nested LODs · Hyper API"),
-                ("Streamlit & FastAPI", "64 Live Apps · Excel MIS"),
+                ("Power BI & Tableau", "DAX Calc Groups · LODs"),
+                ("64 Streamlit & FastAPI", "Pydantic v2 · Excel MIS"),
+                ("2×500K Sovereign Sites", "124 Engines + 498 Pavilions"),
             ],
-            "footer": "5 Flagships + 59 Apps",
+            "footer": "10,000 Realms · 64 Apps",
         },
     ]
 

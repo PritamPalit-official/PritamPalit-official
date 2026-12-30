@@ -23,8 +23,12 @@ jobs:
         with:
           python-version: '3.11'
           
-      - name: Update Activity Feed
-        run: python update_activity.py
+      - name: Update Activity Feed & Verify Profile Audit
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python update_activity.py
+          python scripts/audit_profile.py
         
       - name: Commit and Push Changes
         run: |

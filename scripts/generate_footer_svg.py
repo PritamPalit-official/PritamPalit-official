@@ -62,7 +62,7 @@ def build_footer_svg(yearly: dict[int, tuple[int, int, int]]) -> str:
         (2023, 258, 204, 26.0, "ECE & SQL Core", "ML & Stats Foundations", "#2ee59d", "#159a67", "#0b5f41"),
         (2024, 398, 204, 42.0, "HDFC Life Analyst", "-30% TAT · +12% Qual", "#00f5d4", "#00a896", "#026761"),
         (2025, 538, 204, 62.0, f"{c25} Contribs · {r25} Repos", "Portfolio Foundations", "#f59e0b", "#b45309", "#78350f"),
-        (2026, 682, 204, 108.0, f"{c26} Contribs · {r26}+ Repos", f"{yoy_mult}x Velocity · 64 Live Apps", "#c084fc", "#7e22ce", "#4c1d95"),
+        (2026, 682, 204, 108.0, f"{c26} Contribs · {r26}+ Repos", f"{yoy_mult}x Velocity · 10K Realms · 64 Apps", "#c084fc", "#7e22ce", "#4c1d95"),
     ]
 
     pillars_svg: list[str] = []
