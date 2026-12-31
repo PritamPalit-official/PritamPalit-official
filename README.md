@@ -1,36 +1,23 @@
-<!-- Greeting & Interactive 3D Portal Hero -->
+<!-- Greeting Hero Banner -->
 <div align="center">
-  <a href="https://pritampalit-official.github.io/" title="Launch Interactive 3D Celestial Observatory 1.0 (Tier-30 · 5,00,000 Pts)"><img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/header.svg?v=650" width="800" alt="Pritam Palit — Click to Launch Tier-30 Celestial Observatory" /></a>
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/header.svg?v=660" width="800" alt="Pritam Palit — Data Analyst, Analytics Engineer & BI Architect" />
 </div>
 
 <br>
 
-<!-- Contact & Tier-30 Dual-Portal Badges (zero whitespace inside <a> tags to prevent blue underline dots) -->
+<!-- Unified Synchronized Action Bar: Row 1 = Dual Websites · Row 2 = Platforms & Contact -->
 <div align="center">
-  <a href="https://pritampalit-official.github.io/"><img src="https://img.shields.io/badge/Observatory_1.0-Tier_30_500K_%E2%88%9E-10B981?style=for-the-badge&amp;logo=three.js&amp;logoColor=10B981&amp;labelColor=0B1220" alt="Celestial Observatory 1.0 Tier-30 500K" /></a>
-  <a href="https://pritampalit-official.github.io/portfolio-2.0/"><img src="https://img.shields.io/badge/Atelier_2.0-v500.0_500K_%E2%88%9E-E7DFD1?style=for-the-badge&amp;logo=vercel&amp;logoColor=E7DFD1&amp;labelColor=07080B" alt="Sovereign Data Atelier 2.0 v500.0" /></a>
-  <a href="https://github.com/PritamPalit-official?tab=repositories"><img src="https://img.shields.io/badge/GitHub-67_Repositories-38BDF8?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=161B22" alt="GitHub 67 Repositories" /></a>
-  <a href="https://share.streamlit.io/"><img src="https://img.shields.io/badge/Streamlit-64%2F64_Live_Apps-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=FF4B4B&amp;labelColor=161B22" alt="Streamlit 64 Live Apps" /></a>
+  <a href="https://pritampalit-official.github.io/" title="Launch Observatory 1.0 (500K · 124 Engines)"><img src="https://img.shields.io/badge/Observatory_1.0-500K_%C2%B7_124_Engines-10B981?style=for-the-badge&amp;logo=three.js&amp;logoColor=10B981&amp;labelColor=0B1220" alt="Observatory 1.0" /></a>
+  <a href="https://pritampalit-official.github.io/portfolio-2.0/" title="Launch Atelier 2.0 (500K · 498 Pavilions)"><img src="https://img.shields.io/badge/Atelier_2.0-500K_%C2%B7_498_Pavilions-E7DFD1?style=for-the-badge&amp;logo=vercel&amp;logoColor=E7DFD1&amp;labelColor=07080B" alt="Atelier 2.0" /></a>
   <br>
-  <a href="https://public.tableau.com/app/profile/pritam.palit/vizzes"><img src="https://img.shields.io/badge/Tableau_Public-Live_Vizzes-E97627?style=for-the-badge&amp;logo=tableau&amp;logoColor=E97627&amp;labelColor=161B22" alt="Tableau Public" /></a>
-  <a href="https://www.linkedin.com/in/pritam-palit-77b2071b4/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=161B22" alt="LinkedIn" /></a>
-  <a href="mailto:pritampalit02@gmail.com"><img src="https://img.shields.io/badge/Email-pritampalit02%40gmail.com-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;labelColor=161B22" alt="Email" /></a>
+  <a href="https://github.com/PritamPalit-official?tab=repositories"><img src="https://img.shields.io/badge/GitHub-67_Repos-38BDF8?style=flat-square&amp;logo=github&amp;logoColor=white&amp;labelColor=161B22" alt="GitHub 67 Repos" /></a>
+  <a href="https://share.streamlit.io/"><img src="https://img.shields.io/badge/Streamlit-64_Live_Apps-FF4B4B?style=flat-square&amp;logo=streamlit&amp;logoColor=FF4B4B&amp;labelColor=161B22" alt="Streamlit 64 Live Apps" /></a>
+  <a href="https://public.tableau.com/app/profile/pritam.palit/vizzes"><img src="https://img.shields.io/badge/Tableau-Live_Vizzes-E97627?style=flat-square&amp;logo=tableau&amp;logoColor=E97627&amp;labelColor=161B22" alt="Tableau Live Vizzes" /></a>
+  <a href="https://www.linkedin.com/in/pritam-palit-77b2071b4/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=161B22" alt="LinkedIn" /></a>
+  <a href="mailto:pritampalit02@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=flat-square&amp;logo=gmail&amp;logoColor=white&amp;labelColor=161B22" alt="Email Pritam Palit" /></a>
 </div>
 
 <br>
-
-<!-- Quick Section Index -->
-<p align="center">
-  <a href="#-dual-tier-30-interactive-portfolio-ecosystem"><b>Portals (2×500K)</b></a> ·
-  <a href="#-recruiter-command--fast-track-eval-deck"><b>Recruiter Deck</b></a> ·
-  <a href="#-professional-experience"><b>Experience</b></a> ·
-  <a href="#-technical-skills--production-stack-architecture"><b>Stack &amp; Radar</b></a> ·
-  <a href="#-end-to-end-analytics--decision-architecture-animated-dataflow"><b>Architecture</b></a> ·
-  <a href="#-top-6-pinned-production-flagships-level-10-ci--live-portals--verified-impact"><b>Top-6 Pins</b></a> ·
-  <a href="#-engineering-telemetry--portfolio-footprint"><b>Telemetry</b></a> ·
-  <a href="#-3d-isometric-contribution-skyline--telemetry"><b>3D Skyline</b></a> ·
-  <a href="#-verified-credentials--academic-foundation"><b>Credentials</b></a>
-</p>
 
 <p align="center">
   <b>Data Analyst | Business Analyst | MIS Analyst with 1+ year of combined professional experience in KPI dashboards, business reporting, SQL, and statistical analysis across BFSI, e-commerce, and digital business environments.</b>
@@ -63,12 +50,7 @@
 ## 🌌 Dual Tier-30 Interactive Portfolio Ecosystem
 
 <div align="center">
-  <a href="https://pritampalit-official.github.io/" title="Explore 5,000 Realms in Observatory 1.0"><img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/dual_portal_showcase.svg?v=500" width="800" alt="Dual Tier-30 Interactive Portfolio Ecosystem (10,000 Realms · 10,00,000 Points)" /></a>
-</div>
-
-<div align="center">
-  <a href="https://pritampalit-official.github.io/"><img src="https://img.shields.io/badge/Launch_Observatory_1.0-124_War--Room_Engines-00F5D4?style=flat-square&amp;labelColor=090E17" alt="Launch Observatory 1.0" /></a>
-  <a href="https://pritampalit-official.github.io/portfolio-2.0/"><img src="https://img.shields.io/badge/Launch_Atelier_2.0-498_Pavilions_%C2%B7_Studios_A--V-E7DFD1?style=flat-square&amp;labelColor=090E17" alt="Launch Atelier 2.0" /></a>
+  <img src="https://raw.githubusercontent.com/PritamPalit-official/PritamPalit-official/main/assets/dual_portal_showcase.svg?v=660" width="800" alt="Dual Tier-30 Interactive Portfolio Ecosystem (10,000 Realms · 10,00,000 Points)" />
 </div>
 
 ---
