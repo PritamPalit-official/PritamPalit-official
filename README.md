@@ -5,16 +5,14 @@
 
 <br>
 
-<!-- Unified Synchronized Action Bar: Row 1 = Dual Websites · Row 2 = Platforms & Contact -->
+<!-- Unified Single-Row Action Bar (Zero Repetitive Metrics or Duplicate Links) -->
 <div align="center">
-  <a href="https://pritampalit-official.github.io/" title="Launch Observatory 1.0 (500K · 124 Engines)"><img src="https://img.shields.io/badge/Observatory_1.0-500K_%C2%B7_124_Engines-10B981?style=for-the-badge&amp;logo=three.js&amp;logoColor=10B981&amp;labelColor=0B1220" alt="Observatory 1.0" /></a>
-  <a href="https://pritampalit-official.github.io/portfolio-2.0/" title="Launch Atelier 2.0 (500K · 498 Pavilions)"><img src="https://img.shields.io/badge/Atelier_2.0-500K_%C2%B7_498_Pavilions-E7DFD1?style=for-the-badge&amp;logo=vercel&amp;logoColor=E7DFD1&amp;labelColor=07080B" alt="Atelier 2.0" /></a>
-  <br>
-  <a href="https://github.com/PritamPalit-official?tab=repositories"><img src="https://img.shields.io/badge/GitHub-67_Repos-38BDF8?style=flat-square&amp;logo=github&amp;logoColor=white&amp;labelColor=161B22" alt="GitHub 67 Repos" /></a>
-  <a href="https://share.streamlit.io/"><img src="https://img.shields.io/badge/Streamlit-64_Live_Apps-FF4B4B?style=flat-square&amp;logo=streamlit&amp;logoColor=FF4B4B&amp;labelColor=161B22" alt="Streamlit 64 Live Apps" /></a>
-  <a href="https://public.tableau.com/app/profile/pritam.palit/vizzes"><img src="https://img.shields.io/badge/Tableau-Live_Vizzes-E97627?style=flat-square&amp;logo=tableau&amp;logoColor=E97627&amp;labelColor=161B22" alt="Tableau Live Vizzes" /></a>
+  <a href="https://pritampalit-official.github.io/"><img src="https://img.shields.io/badge/Observatory_1.0-3D_Lab-10B981?style=flat-square&amp;logo=three.js&amp;logoColor=10B981&amp;labelColor=0B1220" alt="Observatory 1.0" /></a>
+  <a href="https://pritampalit-official.github.io/portfolio-2.0/"><img src="https://img.shields.io/badge/Atelier_2.0-Editorial-E7DFD1?style=flat-square&amp;logo=vercel&amp;logoColor=E7DFD1&amp;labelColor=07080B" alt="Atelier 2.0" /></a>
+  <a href="https://public.tableau.com/app/profile/pritam.palit/vizzes"><img src="https://img.shields.io/badge/Tableau-Vizzes-E97627?style=flat-square&amp;logo=tableau&amp;logoColor=E97627&amp;labelColor=161B22" alt="Tableau Public" /></a>
+  <a href="https://share.streamlit.io/"><img src="https://img.shields.io/badge/Streamlit-Apps-FF4B4B?style=flat-square&amp;logo=streamlit&amp;logoColor=FF4B4B&amp;labelColor=161B22" alt="Streamlit Cloud" /></a>
   <a href="https://www.linkedin.com/in/pritam-palit-77b2071b4/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=161B22" alt="LinkedIn" /></a>
-  <a href="mailto:pritampalit02@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=flat-square&amp;logo=gmail&amp;logoColor=white&amp;labelColor=161B22" alt="Email Pritam Palit" /></a>
+  <a href="mailto:pritampalit02@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&amp;logo=gmail&amp;logoColor=white&amp;labelColor=161B22" alt="Email Pritam Palit" /></a>
 </div>
 
 <br>
@@ -22,28 +20,6 @@
 <p align="center">
   <b>Data Analyst | Business Analyst | MIS Analyst with 1+ year of combined professional experience in KPI dashboards, business reporting, SQL, and statistical analysis across BFSI, e-commerce, and digital business environments.</b>
 </p>
-
-<!-- Executive KPI Summary Strip -->
-<table width="100%">
-  <thead>
-    <tr>
-      <th align="center">Interactive Realms</th>
-      <th align="center">Live Calculators &amp; Labs</th>
-      <th align="center">Streamlit Cloud Coverage</th>
-      <th align="center">Financial Reconciliation</th>
-      <th align="center">HDFC Life KPI Impact</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center"><b>10,000 Realms</b><br><sub>2 × 5,00,000 Pts (Tier-30)</sub></td>
-      <td align="center"><b>165 Engines / Studios</b><br><sub>124 War-Room + 41 Atelier Labs</sub></td>
-      <td align="center"><b>64 / 64 Apps (100%)</b><br><sub>Every project repo deployed</sub></td>
-      <td align="center"><b>$0.00 / ₹0.00 Drift</b><br><sub>500× BigInt + dbt 16/16 Tests</sub></td>
-      <td align="center"><b>-30% TAT · +12% Qual</b><br><sub>10K+ SQL rows · -40% Ad-Hoc</sub></td>
-    </tr>
-  </tbody>
-</table>
 
 ---
 
