@@ -5,10 +5,9 @@
 
 <br>
 
-<!-- Unified Single-Row Action Bar (Zero Repetitive Metrics or Duplicate Links) -->
+<!-- Unified Single-Row Action Bar (1 Website Portal + Platforms & Contact) -->
 <div align="center">
-  <a href="https://pritampalit-official.github.io/"><img src="https://img.shields.io/badge/Observatory_1.0-3D_Lab-10B981?style=flat-square&amp;logo=three.js&amp;logoColor=10B981&amp;labelColor=0B1220" alt="Observatory 1.0" /></a>
-  <a href="https://pritampalit-official.github.io/portfolio-2.0/"><img src="https://img.shields.io/badge/Atelier_2.0-Editorial-E7DFD1?style=flat-square&amp;logo=vercel&amp;logoColor=E7DFD1&amp;labelColor=07080B" alt="Atelier 2.0" /></a>
+  <a href="https://pritampalit-official.github.io/"><img src="https://img.shields.io/badge/Portfolio-Live-10B981?style=flat-square&amp;logo=three.js&amp;logoColor=10B981&amp;labelColor=0B1220" alt="Interactive Portfolio" /></a>
   <a href="https://public.tableau.com/app/profile/pritam.palit/vizzes"><img src="https://img.shields.io/badge/Tableau-Vizzes-E97627?style=flat-square&amp;logo=tableau&amp;logoColor=E97627&amp;labelColor=161B22" alt="Tableau Public" /></a>
   <a href="https://share.streamlit.io/"><img src="https://img.shields.io/badge/Streamlit-Apps-FF4B4B?style=flat-square&amp;logo=streamlit&amp;logoColor=FF4B4B&amp;labelColor=161B22" alt="Streamlit Cloud" /></a>
   <a href="https://www.linkedin.com/in/pritam-palit-77b2071b4/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=161B22" alt="LinkedIn" /></a>
@@ -41,7 +40,7 @@
   <summary><b>⚡ Instant Role-Match Tracks (Click to Expand Direct Proof Links)</b></summary>
   <br>
   <ul>
-    <li><b>Data Analyst / Business Analyst:</b> <a href="https://github.com/PritamPalit-official/automated-mis-reconciliation-engine">3-Way ERP MIS Close</a> (<code>0.00</code> diff across 46.7k lines) · <a href="https://github.com/PritamPalit-official/ab-uplift-toolkit">A/B &amp; CUPED Uplift</a> (-48.8% variance) · <a href="https://pritampalit-official.github.io/portfolio-2.0/">Atelier 2.0 500K</a></li>
+    <li><b>Data Analyst / Business Analyst:</b> <a href="https://github.com/PritamPalit-official/automated-mis-reconciliation-engine">3-Way ERP MIS Close</a> (<code>0.00</code> diff across 46.7k lines) · <a href="https://github.com/PritamPalit-official/ab-uplift-toolkit">A/B &amp; CUPED Uplift</a> (-48.8% variance)</li>
     <li><b>Analytics Engineer (SQL + dbt + Lakehouse):</b> <a href="https://github.com/PritamPalit-official/ga4-dbt-clickstream-warehouse">GA4 BigQuery + dbt</a> (92.38% pruning, 16/16 dbt tests) · <a href="https://github.com/PritamPalit-official/competitor-price-scd2-warehouse">SCD-2 Warehouse</a> · <a href="https://github.com/PritamPalit-official/mandi-data-quality">27-Rule SQL DQ</a></li>
     <li><b>BI &amp; MIS Architect (MS PL-300 + Tableau):</b> <a href="https://github.com/PritamPalit-official/banking-nim-alm-rls-cockpit">Banking ALM Star Schema + RLS</a> · <a href="https://github.com/PritamPalit-official/synthea-care-gap-clinical-cockpit">Synthea Nested LODs</a> · <a href="https://github.com/PritamPalit-official/powerquery-control-total-mis-pack">Power Query M R1–R6 Pack</a></li>
     <li><b>Quantitative Risk &amp; Causal Data Science:</b> <a href="https://github.com/PritamPalit-official/fintech-credit-scorecard-optimizer">Fintech Credit Scorecard (KS 61%)</a> · <a href="https://github.com/PritamPalit-official/payment-fraud-velocity-engine">Payment Fraud PR-AUC 0.956</a> · <a href="https://github.com/PritamPalit-official/psm-doubly-robust-causal-engine">Doubly-Robust AIPW + Rosenbaum</a></li>
