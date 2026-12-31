@@ -5,13 +5,14 @@
 
 <br>
 
-<!-- Unified Single-Row Action Bar (1 Website Portal + Platforms & Contact) -->
+<!-- Unified Single-Row Action Bar (Clean Single-Text Pills) -->
 <div align="center">
-  <a href="https://pritampalit-official.github.io/"><img src="https://img.shields.io/badge/Portfolio-Live-10B981?style=flat-square&amp;logo=three.js&amp;logoColor=10B981&amp;labelColor=0B1220" alt="Interactive Portfolio" /></a>
-  <a href="https://public.tableau.com/app/profile/pritam.palit/vizzes"><img src="https://img.shields.io/badge/Tableau-Vizzes-E97627?style=flat-square&amp;logo=tableau&amp;logoColor=E97627&amp;labelColor=161B22" alt="Tableau Public" /></a>
-  <a href="https://share.streamlit.io/"><img src="https://img.shields.io/badge/Streamlit-Apps-FF4B4B?style=flat-square&amp;logo=streamlit&amp;logoColor=FF4B4B&amp;labelColor=161B22" alt="Streamlit Cloud" /></a>
-  <a href="https://www.linkedin.com/in/pritam-palit-77b2071b4/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=161B22" alt="LinkedIn" /></a>
-  <a href="mailto:pritampalit02@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&amp;logo=gmail&amp;logoColor=white&amp;labelColor=161B22" alt="Email Pritam Palit" /></a>
+  <a href="https://pritampalit-official.github.io/"><img src="https://img.shields.io/badge/Celestial_Observatory-0D9488?style=flat-square&amp;logo=three.js&amp;logoColor=white" alt="Celestial Observatory" /></a>
+  <a href="https://pritampalit-official.github.io/portfolio-2.0/"><img src="https://img.shields.io/badge/Sovereign_Atelier_2.0-334155?style=flat-square&amp;logo=vercel&amp;logoColor=E7DFD1" alt="Sovereign Atelier 2.0" /></a>
+  <a href="https://public.tableau.com/app/profile/pritam.palit/vizzes"><img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&amp;logo=tableau&amp;logoColor=white" alt="Tableau Public" /></a>
+  <a href="https://share.streamlit.io/"><img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit Cloud" /></a>
+  <a href="https://www.linkedin.com/in/pritam-palit-77b2071b4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:pritampalit02@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email Pritam Palit" /></a>
 </div>
 
 <br>
